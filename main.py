@@ -23,7 +23,7 @@ try:
 except Exception:
     TZ = timezone(timedelta(hours=5))
 
-VERSION = "2026-12-11b (tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
+VERSION = "2026-12-11d (bir telefondan bir nechta o‘quvchi; viloyat/tuman; vaqt xabarlari; tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
 SUBJECTS = ["Ingliz tili", "Matematika", "Mental arifmetika", "IT"]
 # Ingliz tili darajalari (tests/questions.json dagi bo‘limlar)
 ENGLISH_LEVELS = {"Starter": "Starter", "Beginner": "Beginner", "Elementary": "Elementary", "Intermediate": "Intermediate", "Advanced": "Advanced"}
@@ -60,10 +60,56 @@ def school_label(v):
     return f"{v}-maktab" if str(v).isdigit() else str(v)
 
 
-REG_FIELDS = ["name", "birth", "school", "grade", "subject", "level"]
+def _sh(*xs): return [f"{x} shahri" for x in xs]
+def _tm(*xs): return [f"{x} tumani" for x in xs]
+REGIONS = {
+    "Toshkent shahri": _tm("Bektemir", "Chilonzor", "Mirobod", "Mirzo Ulug‘bek", "Olmazor", "Sergeli", "Shayxontohur",
+                           "Uchtepa", "Yakkasaroy", "Yashnobod", "Yangihayot", "Yunusobod"),
+    "Toshkent viloyati": _sh("Nurafshon", "Angren", "Bekobod", "Chirchiq", "Olmaliq", "Ohangaron", "Yangiyo‘l")
+        + _tm("Bekobod", "Bo‘ka", "Bo‘stonliq", "Chinoz", "Ohangaron", "Oqqo‘rg‘on", "Parkent", "Piskent", "Qibray",
+              "Quyichirchiq", "O‘rtachirchiq", "Yuqorichirchiq", "Toshkent", "Yangiyo‘l", "Zangiota"),
+    "Andijon viloyati": _sh("Andijon", "Xonobod")
+        + _tm("Andijon", "Asaka", "Baliqchi", "Bo‘ston", "Buloqboshi", "Izboskan", "Jalaquduq", "Marhamat", "Oltinko‘l",
+              "Paxtaobod", "Qo‘rg‘ontepa", "Shahrixon", "Ulug‘nor", "Xo‘jaobod"),
+    "Buxoro viloyati": _sh("Buxoro", "Kogon")
+        + _tm("Buxoro", "G‘ijduvon", "Jondor", "Kogon", "Olot", "Peshku", "Qorako‘l", "Qorovulbozor", "Romitan", "Shofirkon", "Vobkent"),
+    "Farg‘ona viloyati": _sh("Farg‘ona", "Marg‘ilon", "Qo‘qon", "Quvasoy")
+        + _tm("Bag‘dod", "Beshariq", "Buvayda", "Dang‘ara", "Farg‘ona", "Furqat", "Oltiariq", "Qo‘shtepa", "Quva", "Rishton",
+              "So‘x", "Toshloq", "Uchko‘prik", "O‘zbekiston", "Yozyovon"),
+    "Jizzax viloyati": _sh("Jizzax")
+        + _tm("Arnasoy", "Baxmal", "Do‘stlik", "Forish", "G‘allaorol", "Mirzacho‘l", "Paxtakor", "Sharof Rashidov",
+              "Yangiobod", "Zafarobod", "Zarbdor", "Zomin"),
+    "Xorazm viloyati": _sh("Urganch", "Xiva")
+        + _tm("Bog‘ot", "Gurlan", "Hazorasp", "Qo‘shko‘pir", "Shovot", "Tuproqqal’a", "Urganch", "Xiva", "Xonqa", "Yangiariq", "Yangibozor"),
+    "Namangan viloyati": _sh("Namangan")
+        + _tm("Chortoq", "Chust", "Davlatobod", "Kosonsoy", "Mingbuloq", "Namangan", "Norin", "Pop", "To‘raqo‘rg‘on",
+              "Uchqo‘rg‘on", "Uychi", "Yangi Namangan", "Yangiqo‘rg‘on"),
+    "Navoiy viloyati": _sh("Navoiy", "Zarafshon", "G‘ozg‘on")
+        + _tm("Karmana", "Konimex", "Navbahor", "Nurota", "Qiziltepa", "Tomdi", "Uchquduq", "Xatirchi"),
+    "Qashqadaryo viloyati": _sh("Qarshi", "Shahrisabz")
+        + _tm("Chiroqchi", "Dehqonobod", "G‘uzor", "Kasbi", "Kitob", "Koson", "Ko‘kdala", "Mirishkor", "Muborak", "Nishon",
+              "Qamashi", "Qarshi", "Shahrisabz", "Yakkabog‘"),
+    "Samarqand viloyati": _sh("Samarqand", "Kattaqo‘rg‘on")
+        + _tm("Bulung‘ur", "Ishtixon", "Jomboy", "Kattaqo‘rg‘on", "Narpay", "Nurobod", "Oqdaryo", "Pastdarg‘om", "Paxtachi",
+              "Payariq", "Qo‘shrabot", "Samarqand", "Toyloq", "Urgut"),
+    "Sirdaryo viloyati": _sh("Guliston", "Shirin", "Yangiyer")
+        + _tm("Boyovut", "Guliston", "Mirzaobod", "Oqoltin", "Sardoba", "Sayxunobod", "Sirdaryo", "Xovos"),
+    "Surxondaryo viloyati": _sh("Termiz")
+        + _tm("Angor", "Bandixon", "Boysun", "Denov", "Jarqo‘rg‘on", "Muzrabot", "Oltinsoy", "Qiziriq", "Qumqo‘rg‘on",
+              "Sariosiyo", "Sherobod", "Sho‘rchi", "Termiz", "Uzun"),
+    "Qoraqalpog‘iston Respublikasi": _sh("Nukus")
+        + _tm("Amudaryo", "Beruniy", "Bo‘zatov", "Chimboy", "Ellikqal’a", "Kegeyli", "Mo‘ynoq", "Nukus", "Qanliko‘l",
+              "Qo‘ng‘irot", "Qorao‘zak", "Shumanay", "Taxiatosh", "Taxtako‘pir", "To‘rtko‘l", "Xo‘jayli"),
+}
+MAX_STUDENTS_PER_PHONE = 15
+ADD_STUDENT = "➕ Yana o‘quvchi qo‘shish"
+
+REG_FIELDS = ["name", "birth", "region", "district", "school", "grade", "subject", "level"]
 REG_LABELS = {
     "name": "Ism va familyangizni to‘liq kiriting:",
     "birth": "Tug‘ilgan sanangizni yil.oy.kun ko‘rinishida kiriting.\nMasalan: 2012.05.23",
+    "region": "Qaysi viloyatdansiz? Tanlang:",
+    "district": "Qaysi tuman yoki shahardansiz? Tanlang:",
     "school": "Qaysi maktabda o‘qiysiz?\nMaktab nomini yozing (masalan: 25-maktab yoki Navoiy nomidagi maktab):",
     "grade": "Nechinchi sinfda o‘qiysiz?",
     "subject": "Qaysi fandan test topshirmoqchisiz?",
@@ -115,6 +161,14 @@ def init_db():
         for stmt in SCHEMA:
             c.execute(stmt)
         c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS school TEXT")
+        # bitta telefondan bir nechta o‘quvchi: telegram_id = o‘quvchi raqami, chat_id = telefon (Telegram akkaunt)
+        c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS chat_id BIGINT")
+        c.execute("UPDATE users SET chat_id=telegram_id WHERE chat_id IS NULL")
+        c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS region TEXT")
+        c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS district TEXT")
+        c.execute("ALTER TABLE users ADD COLUMN IF NOT EXISTS reg_no BIGSERIAL")
+        c.execute("CREATE INDEX IF NOT EXISTS users_chat_idx ON users(chat_id)")
+        c.execute("CREATE SEQUENCE IF NOT EXISTS student_seq")
         # "Pre-Intermediate" darajasi "Intermediate" ga almashtirildi
         c.execute("UPDATE users SET level='Intermediate' WHERE subject='Ingliz tili' AND level='Pre-Intermediate'")
         # mental arifmetika misollari almashtirildi: eski daraja nomi yangisiga o‘tkaziladi
@@ -132,6 +186,26 @@ def set_setting(key, value):
 
 def get_user(uid):
     return q_one("SELECT * FROM users WHERE telegram_id=%s", (uid,))
+
+def chat_of(sid):
+    """O‘quvchi qaysi telefondan (Telegram chatidan) ro‘yxatdan o‘tgan."""
+    row = q_one("SELECT chat_id FROM users WHERE telegram_id=%s", (sid,))
+    return row["chat_id"] if row and row["chat_id"] else sid
+
+def students_of(chat):
+    return q_all("SELECT * FROM users WHERE chat_id=%s ORDER BY reg_no", (chat,))
+
+def chat_exam(chat):
+    """Shu telefonda hozir ishlanayotgan test (bir vaqtda bittasi)."""
+    return q_one("SELECT e.* FROM exams e JOIN users u ON u.telegram_id=e.telegram_id WHERE u.chat_id=%s ORDER BY e.started_ts LIMIT 1", (chat,))
+
+def new_student_id(chat):
+    if not q_one("SELECT 1 AS x FROM users WHERE telegram_id=%s", (chat,)):
+        return chat
+    return -q_one("SELECT nextval('student_seq') AS n")["n"]
+
+def del_code(sid):
+    return str(sid) if sid >= 0 else f"m{-sid}"
 
 def get_exam(uid):
     return q_one("SELECT * FROM exams WHERE telegram_id=%s", (uid,))
@@ -205,10 +279,11 @@ def stamp(ts=None):
 def main_keyboard():
     return ReplyKeyboardMarkup([["📝 Ro‘yxatdan o‘tish"], ["🔐 Admin panelga kirish"]], resize_keyboard=True)
 
-def home_keyboard(uid=None):
-    if uid is not None and has_result(uid):
-        return ReplyKeyboardMarkup([["👤 Profil"], ["🔐 Admin panelga kirish"]], resize_keyboard=True)
-    return ReplyKeyboardMarkup([["🧪 Testni boshlash"], ["👤 Profil"], ["🔐 Admin panelga kirish"]], resize_keyboard=True)
+def home_keyboard(chat=None):
+    rows = [["👤 Profil", ADD_STUDENT], ["🔐 Admin panelga kirish"]]
+    if chat is None or any(not has_result(u["telegram_id"]) for u in students_of(chat)):
+        rows.insert(0, ["🧪 Testni boshlash"])
+    return ReplyKeyboardMarkup(rows, resize_keyboard=True)
 
 def admin_keyboard():
     enabled = get_setting("registration_enabled", "1") == "1"
@@ -233,6 +308,10 @@ def reg_keyboard(key, reg=None):
     rows = []
     if key == "grade":
         rows = chunk(GRADES, 3)
+    elif key == "region":
+        rows = chunk(list(REGIONS), 2)
+    elif key == "district":
+        rows = chunk(REGIONS.get(reg.get("region"), []), 2)
     elif key == "subject":
         rows = [[s_] for s_ in SUBJECTS]
     elif key == "level":
@@ -268,29 +347,52 @@ def profile_text(u, title="👤 Shaxsiy kabinet"):
         status = "✅ Test topshirilgan"
     elif get_exam(u["telegram_id"]):
         status = "🔄 Test jarayonida"
+    elif not test_time():
+        status = ("⏳ Olimpiada vaqti hali belgilanmagan. Hozircha testni boshlab bo‘lmaydi.\n"
+                  "🔔 Admin vaqtni belgilashi bilan sizga shu bot orqali xabar yuboriladi.")
     else:
         status = f"⏳ Olimpiada: {schedule_line()}"
     return (f"{title}\n\nIsm-familya: {u['full_name']}\nTug‘ilgan sana: {birth} ({u['age']} yosh)\n"
+            f"Hudud: {u.get('region') or '—'}, {u.get('district') or '—'}\n"
             f"Maktab: {school_label(u['school'])}\nSinf: {u['grade']}\n"
             f"Fan: {u['subject'] or '—'}\nDaraja: {u['level'] or '—'}\n\n{status}\n"
             "Test vaqti kelganda tanlagan fan va darajangiz bo‘yicha test beriladi.")
 
+def student_short(u):
+    if has_result(u["telegram_id"]):
+        st = "✅ topshirgan"
+    elif get_exam(u["telegram_id"]):
+        st = "🔄 ishlayapti"
+    else:
+        st = "⏳ hali ishlamagan"
+    return f"{u['full_name']} — {u['subject']}, {u['level']} ({st})"
+
+def students_text(chat):
+    us = students_of(chat)
+    return "👥 Shu telefondan ro‘yxatdan o‘tgan o‘quvchilar:\n" + "\n".join(f"{i}. {student_short(u)}" for i, u in enumerate(us, 1))
+
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    u = get_user(update.effective_user.id)
-    if u:
-        await update.message.reply_text(profile_text(u), reply_markup=home_keyboard(u["telegram_id"]))
+    chat = update.effective_user.id
+    if students_of(chat):
+        await update.message.reply_text(f"Assalomu alaykum!\n\n{students_text(chat)}\n\n"
+                                        f"Testni ishlash uchun “🧪 Testni boshlash” ni bosing. Yana o‘quvchi qo‘shish uchun “{ADD_STUDENT}” ni bosing.",
+                                        reply_markup=home_keyboard(chat))
     else:
         await update.message.reply_text("Assalomu alaykum! Olimpiada botiga xush kelibsiz.\nQuyidagi tugmalardan birini tanlang.", reply_markup=main_keyboard())
     return ConversationHandler.END
 
 async def registration_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
-    uid = update.effective_user.id
-    if has_result(uid) or get_exam(uid):
-        await update.message.reply_text("Siz testni boshlagansiz yoki topshirib bo‘lgansiz, qayta ro‘yxatdan o‘tish shart emas.", reply_markup=home_keyboard(uid))
-        return ConversationHandler.END
+    chat = update.effective_user.id
+    have = students_of(chat)
+    back = home_keyboard(chat) if have else main_keyboard()
     if get_setting("registration_enabled", "1") != "1":
-        await update.message.reply_text("Hozir ro‘yxatdan o‘tish yopilgan. Admin ochganda qayta urinib ko‘ring.", reply_markup=main_keyboard())
+        await update.message.reply_text("Hozir ro‘yxatdan o‘tish yopilgan. Admin ochganda qayta urinib ko‘ring.", reply_markup=back)
         return ConversationHandler.END
+    if len(have) >= MAX_STUDENTS_PER_PHONE:
+        await update.message.reply_text(f"Bitta telefondan ko‘pi bilan {MAX_STUDENTS_PER_PHONE} ta o‘quvchi ro‘yxatdan o‘tishi mumkin.", reply_markup=back)
+        return ConversationHandler.END
+    if have:
+        await update.message.reply_text(f"{students_text(chat)}\n\n➕ Yangi o‘quvchini ro‘yxatdan o‘tkazamiz.")
     context.user_data["reg"] = {}
     context.user_data["reg_index"] = 0
     await update.message.reply_text(REG_LABELS["name"], reply_markup=reg_keyboard("name"))
@@ -299,7 +401,8 @@ async def registration_start(update: Update, context: ContextTypes.DEFAULT_TYPE)
 async def registration_step(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = (update.message.text or "").strip()
     if text == CANCEL:
-        await update.message.reply_text("Ro‘yxatdan o‘tish bekor qilindi.", reply_markup=main_keyboard())
+        chat = update.effective_user.id
+        await update.message.reply_text("Ro‘yxatdan o‘tish bekor qilindi.", reply_markup=home_keyboard(chat) if students_of(chat) else main_keyboard())
         return ConversationHandler.END
     reg = context.user_data.setdefault("reg", {})
     i = context.user_data.get("reg_index", 0)
@@ -307,6 +410,12 @@ async def registration_step(update: Update, context: ContextTypes.DEFAULT_TYPE):
     error = None
     if key == "name" and len(text.split()) < 2:
         error = "Iltimos, ism va familyani birga kiriting."
+    elif key == "name" and any(u["full_name"].lower() == " ".join(text.split()).lower() for u in students_of(update.effective_user.id)):
+        error = "Bu o‘quvchi shu telefondan allaqachon ro‘yxatdan o‘tgan. Boshqa o‘quvchining ism-familyasini kiriting yoki ❌ Bekor qilish ni bosing."
+    elif key == "region" and text not in REGIONS:
+        error = "Iltimos, viloyatni tugmalardan tanlang."
+    elif key == "district" and text not in REGIONS.get(reg.get("region"), []):
+        error = "Iltimos, tuman yoki shaharni tugmalardan tanlang."
     elif key == "birth":
         d = parse_birth(text)
         if d:
@@ -326,6 +435,8 @@ async def registration_step(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if error:
         await update.message.reply_text(error)
         return REGISTRATION
+    if key == "name":
+        text = " ".join(text.split())
     reg[key] = text
     i += 1
     context.user_data["reg_index"] = i
@@ -333,45 +444,55 @@ async def registration_step(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await update.message.reply_text(REG_LABELS[REG_FIELDS[i]], reply_markup=reg_keyboard(REG_FIELDS[i], reg))
         return REGISTRATION
     user = update.effective_user
-    q_exec("""INSERT INTO users(telegram_id,username,full_name,birth_date,age,grade,school,subject,level,registered_at)
-        VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s) ON CONFLICT(telegram_id) DO UPDATE SET
-        username=EXCLUDED.username, full_name=EXCLUDED.full_name, birth_date=EXCLUDED.birth_date, age=EXCLUDED.age,
-        grade=EXCLUDED.grade, school=EXCLUDED.school, subject=EXCLUDED.subject,
-        level=EXCLUDED.level, registered_at=EXCLUDED.registered_at""",
-        (user.id, user.username, reg["name"], reg["birth"], age_from(reg["birth"]), reg["grade"],
-         reg["school"], reg["subject"], reg["level"], stamp()))
+    sid = new_student_id(user.id)
+    q_exec("""INSERT INTO users(telegram_id,chat_id,username,full_name,birth_date,age,region,district,grade,school,subject,level,registered_at)
+        VALUES(%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+        (sid, user.id, user.username, reg["name"], reg["birth"], age_from(reg["birth"]), reg["region"], reg["district"],
+         reg["grade"], reg["school"], reg["subject"], reg["level"], stamp()))
     context.user_data.pop("reg", None)
     context.user_data.pop("reg_index", None)
-    await update.message.reply_text(profile_text(get_user(user.id), "✅ Ro‘yxatdan o‘tish yakunlandi!\n\n👤 Shaxsiy kabinetingiz ochildi"),
+    await update.message.reply_text(profile_text(get_user(sid), "✅ Ro‘yxatdan o‘tish yakunlandi!\n\n👤 Shaxsiy kabinet ochildi")
+                                    + f"\n\n👥 Shu telefondan boshqa o‘quvchini ham ro‘yxatdan o‘tkazish uchun “{ADD_STUDENT}” ni bosing.",
                                     reply_markup=home_keyboard(user.id))
     return ConversationHandler.END
 
 async def profile(update, context):
-    u = get_user(update.effective_user.id)
-    if not u:
+    chat = update.effective_user.id
+    us = students_of(chat)
+    if not us:
         await update.message.reply_text("Avval ro‘yxatdan o‘ting.", reply_markup=main_keyboard()); return
-    await update.message.reply_text(profile_text(u), reply_markup=home_keyboard(u["telegram_id"]))
+    for i, u in enumerate(us, 1):
+        title = f"👤 {i}-o‘quvchi" if len(us) > 1 else "👤 Shaxsiy kabinet"
+        await update.message.reply_text(profile_text(u, title), reply_markup=home_keyboard(chat))
 
 # ───────────────────────── Test ─────────────────────────
 async def start_exam(uid, context):
     """O‘quvchi ro‘yxatdan o‘tishda tanlagan fan va daraja bo‘yicha testni boshlaydi."""
     bot = context.bot
-    send = lambda text, **kw: bot.send_message(uid, text, **kw)
     u = get_user(uid)
     if not u:
-        await send("Avval ro‘yxatdan o‘ting.", reply_markup=main_keyboard()); return
+        await bot.send_message(uid, "Avval ro‘yxatdan o‘ting.", reply_markup=main_keyboard()); return
+    chat = u["chat_id"] or uid
+    send = lambda text, **kw: bot.send_message(chat, text, **kw)
     if has_result(uid):
-        await send("✅ Siz olimpiada testini allaqachon topshirgansiz. Qayta topshirish mumkin emas.", reply_markup=home_keyboard(uid)); return
+        await send(f"✅ {u['full_name']} olimpiada testini allaqachon topshirgan. Qayta topshirish mumkin emas.", reply_markup=home_keyboard(chat)); return
+    other = chat_exam(chat)
+    if other and other["telegram_id"] != uid:
+        ou = get_user(other["telegram_id"])
+        await send(f"⚠️ Hozir shu telefonda {ou['full_name'] if ou else 'boshqa o‘quvchi'} testni ishlayapti. "
+                   "Avval o‘sha testni yakunlang, keyin keyingi o‘quvchi nomidan boshlaysiz.")
+        await send_question(other["telegram_id"], bot); return
     start, end = test_time(), test_end()
     if not start:
-        await send("⏳ Olimpiada boshlanish vaqti hali e’lon qilinmagan. Test admin belgilagan vaqtdan keyin boshlanadi."); return
+        await send("⏳ Olimpiada vaqti hali belgilanmagan, shuning uchun testni boshlab bo‘lmaydi.\n"
+                   "🔔 Admin vaqtni belgilashi bilan sizga shu bot orqali xabar yuboriladi.", reply_markup=home_keyboard(chat)); return
     now = time.time()
     if now < start.timestamp():
         await send(f"⏳ Olimpiada hali boshlanmadi.\n\n📅 Sana: {start.strftime('%d.%m.%Y')}\n🕒 Vaqt: {start.strftime('%H:%M')} (Toshkent vaqti)\n"
                    f"⌛ Davomiyligi: {exam_minutes(u['subject'])} daqiqa\n\nTest aynan shu sana va vaqtda boshlanadi. Shu vaqtda “🧪 Testni boshlash” tugmasini bosing "
                    "yoki botdan kelgan xabardagi tugmadan foydalaning."); return
     if now >= end.timestamp() and not get_exam(uid):
-        await send(f"🏁 Testlar yakunlangan.\nTestni boshlash vaqti soat {end.strftime('%H:%M')} da tugagan, endi testni boshlab bo‘lmaydi.", reply_markup=home_keyboard(uid)); return
+        await send(f"🏁 Testlar yakunlangan.\nTestni boshlash vaqti soat {end.strftime('%H:%M')} da tugagan, endi testni boshlab bo‘lmaydi.", reply_markup=home_keyboard(chat)); return
     if get_exam(uid):
         await send("Test davom etmoqda. Joriy savolga javob bering.")
         await send_question(uid, bot); return
@@ -391,23 +512,66 @@ async def start_exam(uid, context):
     if subject == MENTAL:
         asyncio.create_task(expire_at(bot, uid, deadline))
     how = "Javobni raqam bilan yozib yuboring." if subject == MENTAL else "Javobni A/B/C/D tugmalaridan tanlang."
-    await send(f"📚 {subject} — {level}\nSavollar soni: {len(ids)}\n"
+    await send(f"👤 O‘quvchi: {u['full_name']}\n📚 {subject} — {level}\nSavollar soni: {len(ids)}\n"
                f"⏱ Test {datetime.fromtimestamp(deadline, TZ).strftime('%H:%M')} gacha davom etadi (qolgan vaqt: {minutes_left(deadline)} daqiqa).\n"
                f"{how}\n\nOmad! Boshladik!", reply_markup=ReplyKeyboardRemove())
     await send_question(uid, bot)
 
+async def choose_student(chat, context):
+    """Testni boshlash: shu telefondagi o‘quvchilardan birini tanlash."""
+    bot = context.bot
+    us = students_of(chat)
+    if not us:
+        await bot.send_message(chat, "Avval ro‘yxatdan o‘ting.", reply_markup=main_keyboard()); return
+    ex = chat_exam(chat)
+    if ex:
+        await start_exam(ex["telegram_id"], context); return
+    if len(us) == 1:
+        await start_exam(us[0]["telegram_id"], context); return
+    pending = [u for u in us if not has_result(u["telegram_id"])]
+    if not pending:
+        await bot.send_message(chat, "✅ Shu telefondagi barcha o‘quvchilar testni topshirib bo‘lgan.\n\n" + students_text(chat),
+                               reply_markup=home_keyboard(chat)); return
+    buttons = [[InlineKeyboardButton(f"👤 {u['full_name']} — {u['subject']}"[:60], callback_data=f"pick:{u['telegram_id']}")] for u in pending]
+    done = [u for u in us if has_result(u["telegram_id"])]
+    extra = ("\n\n✅ Topshirib bo‘lganlar: " + ", ".join(u["full_name"] for u in done)) if done else ""
+    await bot.send_message(chat, "🧪 Kimning nomidan test ishlamoqchisiz? O‘quvchini tanlang:" + extra,
+                           reply_markup=InlineKeyboardMarkup(buttons))
+
 async def test_start(update, context):
-    await start_exam(update.effective_user.id, context)
+    await choose_student(update.effective_user.id, context)
+
+async def own_student(chat, data):
+    try:
+        sid = int(data.split(":", 1)[1])
+    except (IndexError, ValueError):
+        return None
+    u = get_user(sid)
+    return sid if u and (u["chat_id"] or sid) == chat else None
+
+async def pick_callback(update, context):
+    query = update.callback_query
+    await query.answer()
+    sid = await own_student(query.from_user.id, query.data)
+    if sid is None:
+        await query.edit_message_text("Bu o‘quvchi topilmadi."); return
+    u = get_user(sid)
+    await query.edit_message_text(f"👤 Tanlandi: {u['full_name']}")
+    await start_exam(sid, context)
 
 async def begin_callback(update, context):
     query = update.callback_query
     await query.answer()
-    await start_exam(query.from_user.id, context)
+    sid = await own_student(query.from_user.id, query.data)
+    if sid is None:
+        await choose_student(query.from_user.id, context); return
+    await start_exam(sid, context)
 
 async def send_question(uid, bot):
     exam = get_exam(uid)
     if not exam:
         return
+    chat = chat_of(uid)
     ids = json.loads(exam["question_ids"])
     i = exam["idx"]
     q = QINDEX.get(exam["subject"], {}).get(exam["level"], {}).get(ids[i]) if i < len(ids) else None
@@ -415,29 +579,31 @@ async def send_question(uid, bot):
         await finish_exam(bot, uid); return
     text = q["q"]
     if "answer" in q:  # mental arifmetika: javob yoziladi, tugma yo‘q
-        await bot.send_message(uid, f"❓ {i+1}/{len(ids)}  ⏱ qolgan vaqt: ~{minutes_left(exam['deadline_ts'])} daq\n\n{text}\n\n✍️ Javobni raqam bilan yozing.")
+        await bot.send_message(chat, f"❓ {i+1}/{len(ids)}  ⏱ qolgan vaqt: ~{minutes_left(exam['deadline_ts'])} daq\n\n{text}\n\n✍️ Javobni raqam bilan yozing.")
         return
     if any(len(option) > 40 for option in q["options"]):
         # uzun variantlar tugmaga sig‘maydi: matnda ko‘rsatiladi, tugmada faqat harf
         text += "\n\n" + "\n".join(f"{'ABCD'[k]}) {option}" for k, option in enumerate(q["options"]))
-        opts = [[InlineKeyboardButton('ABCD'[k], callback_data=f"answer:{i}:{k}") for k in range(len(q["options"]))]]
+        opts = [[InlineKeyboardButton('ABCD'[k], callback_data=f"answer:{uid}:{i}:{k}") for k in range(len(q["options"]))]]
     else:
-        opts = [[InlineKeyboardButton(f"{'ABCD'[k]}. {option}", callback_data=f"answer:{i}:{k}")] for k, option in enumerate(q["options"])]
-    await bot.send_message(uid, f"❓ {i+1}/{len(ids)}  ⏱ qolgan vaqt: ~{minutes_left(exam['deadline_ts'])} daq\n\n{text}",
+        opts = [[InlineKeyboardButton(f"{'ABCD'[k]}. {option}", callback_data=f"answer:{uid}:{i}:{k}")] for k, option in enumerate(q["options"])]
+    await bot.send_message(chat, f"❓ {i+1}/{len(ids)}  ⏱ qolgan vaqt: ~{minutes_left(exam['deadline_ts'])} daq\n\n{text}",
                            reply_markup=InlineKeyboardMarkup(opts))
 
 async def answer_question(update, context):
     query = update.callback_query
     await query.answer()
-    uid = query.from_user.id
+    parts = query.data.split(":")
+    if len(parts) == 4:
+        uid, qi, ai = int(parts[1]), int(parts[2]), int(parts[3])
+    else:  # eski tugmalar
+        uid, qi, ai = query.from_user.id, int(parts[1]), int(parts[2])
     exam = get_exam(uid)
-    if not exam:
+    if not exam or chat_of(uid) != query.from_user.id:
         await query.edit_message_text("Test topilmadi yoki yakunlangan."); return
     if time.time() >= exam["deadline_ts"]:
         await query.edit_message_text("⏰ Vaqt tugadi.")
         await finish_exam(context.bot, uid, expired=True); return
-    _, qi, ai = query.data.split(":")
-    qi, ai = int(qi), int(ai)
     if qi != exam["idx"]:
         return  # eski yoki ikki marta bosilgan tugma
     ids = json.loads(exam["question_ids"])
@@ -451,7 +617,7 @@ async def answer_question(update, context):
 
 async def answer_typed(update, context, exam):
     """Mental arifmetika: o‘quvchi javobni raqam bilan yozadi."""
-    uid = update.effective_user.id
+    uid = exam["telegram_id"]
     text = (update.message.text or "").strip().replace(" ", "")
     if time.time() >= exam["deadline_ts"]:
         await update.message.reply_text("⏰ Vaqt tugadi.")
@@ -473,6 +639,7 @@ async def finish_exam(bot, uid, expired=False):
         return
     u = get_user(uid)
     name = u["full_name"] if u else str(uid)
+    chat = (u["chat_id"] if u else None) or uid
     total = len(json.loads(exam["question_ids"]))
     correct, answered = exam["correct"], exam["idx"]
     finished_ts = exam["deadline_ts"] if expired else min(time.time(), exam["deadline_ts"])
@@ -494,12 +661,15 @@ async def finish_exam(bot, uid, expired=False):
     else:
         body = (f"To‘g‘ri javoblar: {correct}/{total}\nNoto‘g‘ri javoblar: {total-correct}/{total}{extra}\n"
                 f"Natija: {percent}%")
-    msg = await bot.send_message(uid, f"{head}\n\nO‘quvchi: {name}\nFan: {exam['subject']}\nDaraja: {exam['level']}\n"
-                                      f"{body}\nSarflangan vaqt: {fmt_dur(duration)}", reply_markup=home_keyboard(uid))
+    left = [x for x in students_of(chat) if not has_result(x["telegram_id"])]
+    nxt = ("\n\n👥 Shu telefondagi keyingi o‘quvchi nomidan ishlash uchun “🧪 Testni boshlash” ni bosing ("
+           + ", ".join(x["full_name"] for x in left) + ").") if left else ""
+    msg = await bot.send_message(chat, f"{head}\n\nO‘quvchi: {name}\nFan: {exam['subject']}\nDaraja: {exam['level']}\n"
+                                      f"{body}\nSarflangan vaqt: {fmt_dur(duration)}{nxt}", reply_markup=home_keyboard(chat))
     async def delete_later():
         await asyncio.sleep(15)
         try:
-            await bot.delete_message(chat_id=uid, message_id=msg.message_id)
+            await bot.delete_message(chat_id=chat, message_id=msg.message_id)
         except Exception as e:
             print("Natija xabarini o‘chirishda xatolik:", repr(e))
     asyncio.create_task(delete_later())
@@ -530,16 +700,14 @@ async def notify_start(bot):
     set_setting("notified_for", val)
     if time.time() >= end.timestamp():
         return
-    rows = q_all("""SELECT u.telegram_id, u.subject, u.level FROM users u
-        WHERE NOT EXISTS (SELECT 1 FROM results r WHERE r.telegram_id=u.telegram_id)
-          AND NOT EXISTS (SELECT 1 FROM exams e WHERE e.telegram_id=u.telegram_id)""")
+    rows = announce_targets()
     for r in rows:
         try:
-            await bot.send_message(r["telegram_id"],
-                f"🔔 Olimpiada boshlandi!\nFan: {r['subject'] or '—'}\nDaraja: {r['level'] or '—'}\n"
+            await bot.send_message(r["chat_id"] or r["telegram_id"],
+                f"🔔 Olimpiada boshlandi!\nO‘quvchi: {r['full_name']}\nFan: {r['subject'] or '—'}\nDaraja: {r['level'] or '—'}\n"
                 f"Testni soat {end.strftime('%H:%M')} gacha boshlashingiz mumkin. Boshlaganingizdan keyin {exam_minutes(r['subject'])} daqiqa vaqt beriladi."
                 " Tayyor bo‘lsangiz, tugmani bosing.",
-                reply_markup=InlineKeyboardMarkup([[InlineKeyboardButton("🧪 Testni boshlash", callback_data="begin:go")]]))
+                reply_markup=InlineKeyboardMarkup([[InlineKeyboardButton("🧪 Testni boshlash", callback_data=f"begin:{r['telegram_id']}")]]))
         except Exception as e:
             print("Xabar yuborishda xatolik:", r["telegram_id"], repr(e))
         await asyncio.sleep(0.05)
@@ -665,7 +833,7 @@ WAITING_SQL = """SELECT u.* FROM users u
 async def admin_waiting(update, context):
     if not is_admin(update.effective_user.id): return
     rows = q_all(WAITING_SQL)
-    lines = [f"{i}. {r['full_name']} — {r['subject']}/{r['level']} ({school_label(r['school'])})" for i, r in enumerate(rows, 1)]
+    lines = [f"{i}. {r['full_name']} — {r['subject']}/{r['level']} ({r.get('district') or '-'}, {school_label(r['school'])})" for i, r in enumerate(rows, 1)]
     await send_lines(update, f"⏳ Hali test ishlamaganlar: {len(rows)} ta", lines)
 
 def user_status(r):
@@ -682,7 +850,8 @@ USERS_SQL = """SELECT u.*, r.subject AS r_subject, r.correct AS r_correct, r.ans
 
 def user_line(i, r):
     return (f"{i}. {r['full_name']} — {r['subject']}/{r['level']}, {school_label(r['school'])}, {r['grade'] or '-'}\n"
-            f"    {user_status(r)} · o‘chirish: /del_{r['telegram_id']}")
+            f"    📍 {r.get('region') or '-'}, {r.get('district') or '-'}\n"
+            f"    {user_status(r)} · o‘chirish: /del_{del_code(r['telegram_id'])}")
 
 async def admin_users(update, context):
     if not is_admin(update.effective_user.id): return
@@ -728,9 +897,9 @@ async def ask_delete_user(message, uid):
 
 async def delete_command(update, context):
     if not is_admin(update.effective_user.id): return
-    m = re.match(r"^/del_(\d+)", update.message.text or "")
+    m = re.match(r"^/del_(m?)(\d+)", update.message.text or "")
     if m:
-        await ask_delete_user(update.message, int(m.group(1)))
+        await ask_delete_user(update.message, -int(m.group(2)) if m.group(1) else int(m.group(2)))
 
 async def delete_prompt(update, context):
     if not is_admin(update.effective_user.id): return
@@ -871,6 +1040,39 @@ async def duration_prompt(update, context):
                                     reply_markup=ReplyKeyboardMarkup([[CANCEL]], resize_keyboard=True))
     context.user_data["awaiting_schedule"] = "duration_only"
 
+def announce_targets():
+    return q_all("""SELECT u.telegram_id, u.chat_id, u.full_name, u.subject, u.level FROM users u
+        WHERE NOT EXISTS (SELECT 1 FROM results r WHERE r.telegram_id=u.telegram_id)
+          AND NOT EXISTS (SELECT 1 FROM exams e WHERE e.telegram_id=u.telegram_id)
+        ORDER BY u.chat_id, u.reg_no""")
+
+async def announce_schedule(bot, rows, changed=False):
+    """Admin vaqt belgilaganda ro‘yxatdan o‘tganlarga xabar yuboradi."""
+    start, end = test_time(), test_end()
+    if not start:
+        return
+    end_txt = end.strftime('%H:%M') if end.date() == start.date() else end.strftime('%d.%m.%Y %H:%M')
+    title = "📢 Olimpiada vaqti o‘zgardi!" if changed else "📢 Olimpiada vaqti belgilandi!"
+    for r in rows:
+        try:
+            await bot.send_message(r["chat_id"] or r["telegram_id"],
+                f"{title}\n\nO‘quvchi: {r['full_name']}\nFan: {r['subject'] or '—'}\nDaraja: {r['level'] or '—'}\n\n"
+                f"📅 Sana: {start.strftime('%d.%m.%Y')}\n🕒 Test soat {start.strftime('%H:%M')} da boshlanadi (Toshkent vaqti).\n"
+                f"🏁 Testni soat {end_txt} gacha boshlash mumkin, undan keyin boshlab bo‘lmaydi.\n"
+                f"⏱ Boshlaganingizdan keyin {exam_minutes(r['subject'])} daqiqa vaqt beriladi.\n\n"
+                "Vaqt kelganda yana eslatamiz. Omad! 🍀")
+        except Exception as e:
+            print("Xabar yuborishda xatolik:", r["telegram_id"], repr(e))
+        await asyncio.sleep(0.05)
+
+async def start_announce(update, context, changed):
+    rows = announce_targets()
+    task = asyncio.create_task(announce_schedule(context.bot, rows, changed))
+    context.application.bot_data.setdefault("announce_tasks", set()).add(task)
+    task.add_done_callback(context.application.bot_data["announce_tasks"].discard)
+    await update.message.reply_text(f"📢 Ro‘yxatdan o‘tgan {len(rows)} ta o‘quvchiga yangi vaqt haqida xabar yuborilmoqda.",
+                                    reply_markup=admin_keyboard())
+
 def apply_new_deadline():
     """Davomiylik o‘zgarsa, ishlayotgan testlar muddati ham yangilanadi (boshlagan vaqtdan + yangi davomiylik)."""
     q_exec("UPDATE exams SET deadline_ts=started_ts+%s WHERE subject<>%s", (duration_min() * 60, MENTAL))
@@ -904,7 +1106,8 @@ async def schedule_save(update, context):
         if state == "end_only":
             set_setting("end_at", end.strftime("%Y-%m-%d %H:%M"))
             context.user_data.pop("awaiting_schedule", None)
-            await update.message.reply_text(f"✅ Saqlandi.\nOlimpiada: {schedule_line()}", reply_markup=admin_keyboard()); return
+            await update.message.reply_text(f"✅ Saqlandi.\nOlimpiada: {schedule_line()}", reply_markup=admin_keyboard())
+            await start_announce(update, context, changed=True); return
         context.user_data["new_end"] = end.strftime("%Y-%m-%d %H:%M")
         context.user_data["awaiting_schedule"] = "duration"
         await update.message.reply_text(f"Har bir o‘quvchiga testni ishlash uchun necha daqiqa beriladi? Raqam bilan kiriting (masalan: 60). Hozir: {duration_min()} daqiqa.\n"
@@ -912,6 +1115,7 @@ async def schedule_save(update, context):
         return
     if not text.isdigit() or not 1 <= int(text) <= 1440:
         await update.message.reply_text("Davomiylikni daqiqalarda, 1 dan 1440 gacha raqam bilan kiriting.", reply_markup=cancel_kb); return
+    had_time = bool(test_time())
     if state == "duration":
         set_setting("start_at", context.user_data.pop("new_start"))
         set_setting("end_at", context.user_data.pop("new_end"))
@@ -919,6 +1123,8 @@ async def schedule_save(update, context):
     apply_new_deadline()
     context.user_data.pop("awaiting_schedule", None)
     await update.message.reply_text(f"✅ Saqlandi.\nOlimpiada: {schedule_line()}", reply_markup=admin_keyboard())
+    if state == "duration":
+        await start_announce(update, context, changed=had_time)
 
 async def schedule_show(update, context):
     if not is_admin(update.effective_user.id): return
@@ -962,12 +1168,12 @@ async def export_excel(update, context):
         place = place + 1 if grp == prev else 1
         prev = grp
         u = udict.get(r["telegram_id"]) or {}
-        rows.append([place, r["full_name"], u.get("birth_date"), u.get("grade"), u.get("school"),
+        rows.append([place, r["full_name"], u.get("birth_date"), u.get("grade"), u.get("region"), u.get("district"), u.get("school"),
                      r["subject"], r["level"], r["correct"], (r["answered"] if r["subject"] == MENTAL else r["total"]) - r["correct"],
                      r["answered"], r["total"], r["percent"], r["correct"] if r["subject"] == MENTAL else None,
                      fmt_dur(r["duration_sec"]), r["duration_sec"], r["started_at"], r["finished_at"], r["reason"],
-                     u.get("username"), r["telegram_id"]])
-    write_sheet(ws, ["O‘rin (fan/daraja ichida)", "Ism-familya", "Tug‘ilgan sana", "Sinf", "Maktab", "Fan", "Daraja",
+                     u.get("username"), u.get("chat_id") or r["telegram_id"]])
+    write_sheet(ws, ["O‘rin (fan/daraja ichida)", "Ism-familya", "Tug‘ilgan sana", "Sinf", "Viloyat", "Tuman/shahar", "Maktab", "Fan", "Daraja",
                      "To‘g‘ri", "Noto‘g‘ri", "Javob berilgan", "Jami savol", "Foiz (%)", "Ball (Mental arifmetika)", "Sarflangan vaqt", "Sarflangan vaqt (soniya)",
                      "Boshlangan", "Tugagan", "Tugash sababi", "Username", "Telegram ID"], rows)
 
@@ -978,10 +1184,10 @@ async def export_excel(update, context):
         uid = u["telegram_id"]
         r, e = rdict.get(uid), edict.get(uid)
         status = "Topshirgan" if r else ("Ishlayapti" if e else "Topshirmagan")
-        rows.append([u["full_name"], u["birth_date"], u["age"], u["grade"], u["school"], u["subject"], u["level"], status,
+        rows.append([u["full_name"], u["birth_date"], u["age"], u["grade"], u.get("region"), u.get("district"), u["school"], u["subject"], u["level"], status,
                      r["percent"] if r else None, r["correct"] if r and r["subject"] == MENTAL else None,
-                     fmt_dur(r["duration_sec"]) if r else None, u["registered_at"], u["username"], uid])
-    write_sheet(ws2, ["Ism-familya", "Tug‘ilgan sana", "Yosh", "Sinf", "Maktab", "Fan", "Daraja", "Holati",
+                     fmt_dur(r["duration_sec"]) if r else None, u["registered_at"], u["username"], u.get("chat_id") or uid])
+    write_sheet(ws2, ["Ism-familya", "Tug‘ilgan sana", "Yosh", "Sinf", "Viloyat", "Tuman/shahar", "Maktab", "Fan", "Daraja", "Holati",
                       "Foiz (%)", "Ball (Mental arifmetika)", "Sarflangan vaqt", "Ro‘yxatdan o‘tgan vaqt", "Username", "Telegram ID"], rows)
 
     # 3) Hozir ishlayotganlar
@@ -990,14 +1196,14 @@ async def export_excel(update, context):
     for e in sorted(exams, key=lambda e: e["started_ts"]):
         u = udict.get(e["telegram_id"]) or {}
         rows.append([u.get("full_name"), e["subject"], e["level"], f"{e['idx']}/{len(json.loads(e['question_ids']))}",
-                     stamp(e["started_ts"]), stamp(e["deadline_ts"]), e["telegram_id"]])
+                     stamp(e["started_ts"]), stamp(e["deadline_ts"]), u.get("chat_id") or e["telegram_id"]])
     write_sheet(ws3, ["Ism-familya", "Fan", "Daraja", "Javob berilgan savollar", "Boshlagan vaqt", "Tugash vaqti", "Telegram ID"], rows)
 
     # 4) Hali topshirmaganlar
     ws4 = wb.create_sheet("Topshirmaganlar")
-    rows = [[u["full_name"], u["birth_date"], u["grade"], u["school"], u["subject"], u["level"], u["registered_at"], u["username"], u["telegram_id"]]
+    rows = [[u["full_name"], u["birth_date"], u["grade"], u.get("region"), u.get("district"), u["school"], u["subject"], u["level"], u["registered_at"], u["username"], u.get("chat_id") or u["telegram_id"]]
             for u in users if u["telegram_id"] not in rdict and u["telegram_id"] not in edict]
-    write_sheet(ws4, ["Ism-familya", "Tug‘ilgan sana", "Sinf", "Maktab", "Fan", "Daraja", "Ro‘yxatdan o‘tgan vaqt", "Username", "Telegram ID"], rows)
+    write_sheet(ws4, ["Ism-familya", "Tug‘ilgan sana", "Sinf", "Viloyat", "Tuman/shahar", "Maktab", "Fan", "Daraja", "Ro‘yxatdan o‘tgan vaqt", "Username", "Telegram ID"], rows)
 
     bio = io.BytesIO(); wb.save(bio); bio.seek(0)
     await update.message.reply_document(document=bio, filename=f"olimpiada_hisobot_{datetime.now(TZ).strftime('%Y%m%d_%H%M')}.xlsx",
@@ -1008,11 +1214,11 @@ async def text_router(update, context):
     text = (update.message.text or "").strip()
     if context.user_data.get("awaiting_schedule"):
         await schedule_save(update, context); return
-    exam = get_exam(update.effective_user.id)
+    exam = chat_exam(update.effective_user.id)
     if exam and exam["subject"] == MENTAL:
         await answer_typed(update, context, exam); return
     routes = {
-        "📝 Ro‘yxatdan o‘tish": registration_start, "🔐 Admin panelga kirish": admin_begin,
+        "📝 Ro‘yxatdan o‘tish": registration_start, ADD_STUDENT: registration_start, "🔐 Admin panelga kirish": admin_begin,
         "🧪 Testni boshlash": test_start, "👤 Profil": profile,
         "📊 Statistika": admin_stats, "📥 Excel yuklab olish": export_excel,
         "✅ Topshirganlar": admin_finished, "🔄 Ishlayotganlar": admin_active, "⏳ Topshirmaganlar": admin_waiting,
@@ -1031,7 +1237,7 @@ async def text_router(update, context):
         await toggle_registration(update, context)
     else:
         await update.message.reply_text("Menyudagi tugmalardan foydalaning.",
-                                        reply_markup=home_keyboard(update.effective_user.id) if get_user(update.effective_user.id) else main_keyboard())
+                                        reply_markup=home_keyboard(update.effective_user.id) if students_of(update.effective_user.id) else main_keyboard())
 
 async def version(update, context):
     await update.message.reply_text(f"Bot versiyasi: {VERSION}\nFanlar: {', '.join(SUBJECTS)}")
@@ -1082,7 +1288,7 @@ def main():
 
     app = Application.builder().token(TOKEN).post_init(post_init).post_shutdown(post_shutdown).build()
     reg_conv = ConversationHandler(
-        entry_points=[MessageHandler(filters.Regex("^📝 Ro‘yxatdan o‘tish$"), registration_start)],
+        entry_points=[MessageHandler(filters.Regex(f"^(📝 Ro‘yxatdan o‘tish|{ADD_STUDENT})$"), registration_start)],
         states={REGISTRATION: [MessageHandler(filters.TEXT & ~filters.COMMAND, registration_step)]},
         fallbacks=[CommandHandler("cancel", start)],
         allow_reentry=True)
@@ -1098,9 +1304,10 @@ def main():
     app.add_handler(admin_conv)
     app.add_handler(CallbackQueryHandler(answer_question, pattern=r"^answer:"))
     app.add_handler(CallbackQueryHandler(begin_callback, pattern=r"^begin:"))
+    app.add_handler(CallbackQueryHandler(pick_callback, pattern=r"^pick:"))
     app.add_handler(CallbackQueryHandler(delete_callback, pattern=r"^del(all)?:"))
     app.add_handler(CallbackQueryHandler(tests_callback, pattern=r"^qv:"))
-    app.add_handler(MessageHandler(filters.Regex(r"^/del_\d+"), delete_command))
+    app.add_handler(MessageHandler(filters.Regex(r"^/del_m?\d+"), delete_command))
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, text_router))
     app.add_error_handler(error_handler)
     print(f"Olimpiada bot ishga tushdi. Versiya: {VERSION}")
