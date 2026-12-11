@@ -1,0 +1,446 @@
+{
+ "Frontend": [
+  {
+   "n": 1,
+   "q": "HTML hujjati qaysi teg bilan boshlanadi va tugaydi?",
+   "options": [
+    "<doc>",
+    "<body>",
+    "<head>",
+    "<html>"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 2,
+   "q": "Eng kichik sarlavha qaysi teg bilan yoziladi?",
+   "options": [
+    "<h6>",
+    "<h0>",
+    "<small>",
+    "<h1>"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 3,
+   "q": "Havolada boriladigan manzil qaysi atributda yoziladi?",
+   "options": [
+    "src",
+    "href",
+    "url",
+    "link"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 4,
+   "q": "Rasm ko‘rinmasa, uning o‘rniga chiqadigan matn qaysi atributda yoziladi?",
+   "options": [
+    "title",
+    "alt",
+    "name",
+    "src"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "Paragraf (oddiy matn bo‘lagi) qaysi teg bilan yoziladi?",
+   "options": [
+    "<pg>",
+    "<p>",
+    "<text>",
+    "<para>"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "Belgili (raqamsiz) ro‘yxat qaysi teg bilan yaratiladi?",
+   "options": [
+    "<ol>",
+    "<dl>",
+    "<li>",
+    "<ul>"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 7,
+   "q": "Gorizontal chiziq chizadigan teg qaysi?",
+   "options": [
+    "<hr>",
+    "<line>",
+    "<br>",
+    "<hl>"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 8,
+   "q": "Sahifada ko‘rinadigan barcha kontent qaysi teg ichida yoziladi?",
+   "options": [
+    "<title>",
+    "<head>",
+    "<meta>",
+    "<body>"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 9,
+   "q": "Jadval qaysi teg bilan yaratiladi?",
+   "options": [
+    "<tr>",
+    "<tab>",
+    "<table>",
+    "<grid>"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 10,
+   "q": "Jadvalning oddiy katakchasi (ustun ma’lumoti) qaysi teg bilan yoziladi?",
+   "options": [
+    "<tr>",
+    "<col>",
+    "<td>",
+    "<cell>"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 11,
+   "q": "CSS da izoh qanday yoziladi?",
+   "options": [
+    "/* izoh */",
+    "<!-- izoh -->",
+    "// izoh",
+    "# izoh"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 12,
+   "q": "Element kengligini qaysi CSS xossasi belgilaydi?",
+   "options": [
+    "length",
+    "size",
+    "wide",
+    "width"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 13,
+   "q": "Elementga chegara (ramka) qo‘yish uchun qaysi CSS xossasi ishlatiladi?",
+   "options": [
+    "frame",
+    "outline-color",
+    "border",
+    "line"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 14,
+   "q": "Shrift turini (masalan, Arial) qaysi CSS xossasi belgilaydi?",
+   "options": [
+    "font-type",
+    "text-font",
+    "font-family",
+    "font-style"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 15,
+   "q": "Barcha <p> elementlarini CSS da qanday tanlaymiz?",
+   "options": [
+    ".p",
+    "p",
+    "#p",
+    "*p"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 16,
+   "q": "CSS ni HTML teg ichiga to‘g‘ridan-to‘g‘ri yozish uchun qaysi atribut ishlatiladi?",
+   "options": [
+    "id",
+    "css",
+    "style",
+    "class"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "CSS kodini HTML sahifa ichida yozish uchun qaysi teg ishlatiladi?",
+   "options": [
+    "<style>",
+    "<script>",
+    "<link>",
+    "<css>"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "Matnni o‘ngga tekislash uchun qaysi CSS yoziladi?",
+   "options": [
+    "align: right;",
+    "text-align: right;",
+    "float: text-right;",
+    "text-right: true;"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "Elementning tashqi bo‘shlig‘i (boshqa elementlardan masofa) qaysi xossa?",
+   "options": [
+    "spacing",
+    "padding",
+    "border",
+    "margin"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 20,
+   "q": "Matnni qiya (kursiv) qilish uchun qaysi CSS yoziladi?",
+   "options": [
+    "font-style: italic;",
+    "font: slant;",
+    "text-style: italic;",
+    "font-weight: italic;"
+   ],
+   "correct": "A"
+  }
+ ],
+ "Backend Python": [
+  {
+   "n": 1,
+   "q": "print(\"Salom\") natijasi nima?",
+   "options": [
+    "Xato beradi",
+    "Salom",
+    "\"Salom\"",
+    "print Salom"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "print(10 - 2 * 3) natijasi nima?",
+   "options": [
+    "4",
+    "24",
+    "12",
+    "8"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 3,
+   "q": "type(\"7\") qaysi turni qaytaradi?",
+   "options": [
+    "float",
+    "int",
+    "char",
+    "str"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "Python’da o‘zgaruvchiga qiymat berish to‘g‘ri yozilgan qatorni toping.",
+   "options": [
+    "x = 5",
+    "x := 5;",
+    "int x = 5",
+    "let x = 5"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "len([4, 8, 15, 16]) natijasi nima?",
+   "options": [
+    "4",
+    "3",
+    "43",
+    "Xato beradi"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 6,
+   "q": "print(9 // 4) natijasi nima?",
+   "options": [
+    "2.25",
+    "2",
+    "1",
+    "3"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 7,
+   "q": "print(10 % 4) natijasi nima?",
+   "options": [
+    "4",
+    "0",
+    "2.5",
+    "2"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 8,
+   "q": "Kortej (tuple) qanday yoziladi?",
+   "options": [
+    "[1, 2, 3]",
+    "{1, 2, 3}",
+    "(1, 2, 3)",
+    "<1, 2, 3>"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "Butun songa aylantiruvchi funksiya qaysi?",
+   "options": [
+    "toInt()",
+    "int()",
+    "num()",
+    "integer()"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 10,
+   "q": "Funksiyadan qiymat qaytarish uchun qaysi kalit so‘z ishlatiladi?",
+   "options": [
+    "break",
+    "yield back",
+    "give",
+    "return"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "x = [5, 6, 7] bo‘lsa, print(x[0]) natijasi nima?",
+   "options": [
+    "5",
+    "6",
+    "Xato beradi",
+    "7"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 12,
+   "q": "print(\"Py\" + \"thon\") natijasi nima?",
+   "options": [
+    "Py+thon",
+    "Xato beradi",
+    "Py thon",
+    "Python"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 13,
+   "q": "Shart bajarilmaganda ishlaydigan blok qaysi kalit so‘z bilan yoziladi?",
+   "options": [
+    "default",
+    "otherwise",
+    "then",
+    "else"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "for i in range(1, 4): print(i) qaysi sonlarni chiqaradi?",
+   "options": [
+    "1 2 3 4",
+    "0 1 2",
+    "1 2 3",
+    "0 1 2 3"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 15,
+   "q": "Ro‘yxatdan oxirgi elementni olib tashlaydigan metod qaysi?",
+   "options": [
+    "drop()",
+    "pop()",
+    "cut()",
+    "delete()"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 16,
+   "q": "print(5 > 8) natijasi nima?",
+   "options": [
+    "Xato beradi",
+    "True",
+    "False",
+    "5"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "print(str(4) + \"4\") natijasi nima?",
+   "options": [
+    "\"8\"",
+    "Xato beradi",
+    "44",
+    "8"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "Takrorlanmaydigan elementlar to‘plami (set) qanday yoziladi?",
+   "options": [
+    "{1, 2, 3}",
+    "[1, 2, 3]",
+    "(1, 2, 3)",
+    "<1, 2, 3>"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 19,
+   "q": "Quyidagilardan qaysi biri Python’da backend yozish uchun freymvork?",
+   "options": [
+    "Tailwind",
+    "Flask",
+    "Angular",
+    "jQuery"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 20,
+   "q": "print(3 ** 2) natijasi nima?",
+   "options": [
+    "8",
+    "6",
+    "9",
+    "5"
+   ],
+   "correct": "C"
+  }
+ ]
+}

@@ -1,0 +1,1172 @@
+{
+ "Starter": [
+  {
+   "n": 1,
+   "q": "He ___ to the park every evening.",
+   "options": [
+    "walking",
+    "walk",
+    "walks"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 2,
+   "q": "Look! The girls ___ in the garden.",
+   "options": [
+    "dances",
+    "are dancing",
+    "danced"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "They ___ a cake last Sunday.",
+   "options": [
+    "make",
+    "makes",
+    "made"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 4,
+   "q": "We ___ go to the cinema tomorrow.",
+   "options": [
+    "will",
+    "are",
+    "did"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "Are there ___ eggs in the basket?",
+   "options": [
+    "some",
+    "any",
+    "much"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "My birthday is ___ May.",
+   "options": [
+    "on",
+    "at",
+    "in"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "The pencils are ___ the box.\n(Rasmda: qalamlar qutining ichida ✏️📦)",
+   "options": [
+    "in",
+    "between",
+    "on"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 8,
+   "q": "What is this? ⌚",
+   "options": [
+    "ring",
+    "phone",
+    "watch"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "What is this? 💻",
+   "options": [
+    "television",
+    "laptop",
+    "phone"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 10,
+   "q": "The dog is ___ the bed.\n(Rasmda: it karavotning tagida 🐶🛏️)",
+   "options": [
+    "on",
+    "under",
+    "in"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 11,
+   "q": "The cup is ___ the table.\n(Rasmda: piyola stolning ustida ☕)",
+   "options": [
+    "on",
+    "under",
+    "behind"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 12,
+   "q": "We buy bread at ___. 🏪",
+   "options": [
+    "a school",
+    "a hospital",
+    "a shop"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "The ball is ___ the chair.\n(Rasmda: to‘p stulning tagida ⚽🪑)",
+   "options": [
+    "under",
+    "on",
+    "in"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 14,
+   "q": "📖 My Friend Tom\nMy friend Tom is ten. He lives next to our school. He likes drawing and playing football. On Sundays, we ride our bikes together.\n\nHow old is Tom?",
+   "options": [
+    "ten",
+    "eleven",
+    "nine"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 15,
+   "q": "📖 My Friend Tom\nMy friend Tom is ten. He lives next to our school. He likes drawing and playing football. On Sundays, we ride our bikes together.\n\nWhat does Tom like?",
+   "options": [
+    "swimming",
+    "singing",
+    "drawing and football"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 16,
+   "q": "📖 My Friend Tom\nMy friend Tom is ten. He lives next to our school. He likes drawing and playing football. On Sundays, we ride our bikes together.\n\nWhen do they ride their bikes?",
+   "options": [
+    "Mondays",
+    "Sundays",
+    "Fridays"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 17,
+   "q": "📖 My Friend Tom\nMy friend Tom is ten. He lives next to our school. He likes drawing and playing football. On Sundays, we ride our bikes together.\n\nWhere does Tom live?",
+   "options": [
+    "far from school",
+    "next to our school",
+    "in the park"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 18,
+   "q": "⏰ My sister ___ up at 6 every morning.",
+   "options": [
+    "gets",
+    "getting",
+    "get"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 19,
+   "q": "🐱🐱🐱 There ___ three cats in the garden.",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 20,
+   "q": "☂️ I need ___ umbrella today.",
+   "options": [
+    "an",
+    "a",
+    "two"
+   ],
+   "correct": "A"
+  }
+ ],
+ "Beginner": [
+  {
+   "n": 1,
+   "q": "👧👉👦 ___ is pointing at the boy.",
+   "options": [
+    "She",
+    "They",
+    "He"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 2,
+   "q": "👧👧🏀 ___ are playing basketball.",
+   "options": [
+    "I",
+    "He",
+    "They"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 3,
+   "q": "👧 ___ is my sister.",
+   "options": [
+    "She",
+    "It",
+    "He"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "👦👦🏫 ___ are at school.",
+   "options": [
+    "He",
+    "They",
+    "She"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "👨‍⚕️ ___ is a doctor.",
+   "options": [
+    "We",
+    "He",
+    "I"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "What is this? 🍌",
+   "options": [
+    "orange",
+    "apple",
+    "banana"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "What is this? 🐱",
+   "options": [
+    "fish",
+    "cat",
+    "dog"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "What is this? 🖊️",
+   "options": [
+    "book",
+    "bag",
+    "pen"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "What is this? 🏠",
+   "options": [
+    "tree",
+    "car",
+    "house"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 10,
+   "q": "What is this? 🚲",
+   "options": [
+    "bike",
+    "bus",
+    "car"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 11,
+   "q": "What is this? 🐟",
+   "options": [
+    "bird",
+    "cat",
+    "fish"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "What is this? ✈️",
+   "options": [
+    "bus",
+    "plane",
+    "train"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 13,
+   "q": "What is this? 🌳",
+   "options": [
+    "flower",
+    "tree",
+    "house"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 14,
+   "q": "What is this? 🛏️",
+   "options": [
+    "bed",
+    "table",
+    "chair"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 15,
+   "q": "What is this? 📏",
+   "options": [
+    "book",
+    "ruler",
+    "pencil"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 16,
+   "q": "The bird is ___ the tree.\n(Rasmda: qush daraxtning ustida 🐦🌳)",
+   "options": [
+    "in",
+    "under",
+    "on"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "The pen is ___ the bag.\n(Rasmda: ruchka sumkaning ichida 🖊️🎒)",
+   "options": [
+    "in",
+    "on",
+    "under"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "The cat is ___ the table.\n(Rasmda: mushuk stolning tagida 🐱)",
+   "options": [
+    "on",
+    "in",
+    "under"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "The girl is ___ the two boys.\n👦 👧 👦",
+   "options": [
+    "between",
+    "on",
+    "under"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "The apple is ___ the plate.\n(Rasmda: olma likopchaning ustida 🍎)",
+   "options": [
+    "under",
+    "on",
+    "between"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 21,
+   "q": "👧 I ___ a pupil.",
+   "options": [
+    "are",
+    "is",
+    "am"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 22,
+   "q": "👦⚽ He ___ a ball.",
+   "options": [
+    "has",
+    "is",
+    "have"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 23,
+   "q": "👦👧 You and I ___ friends.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 24,
+   "q": "🐱 My cat ___ small.",
+   "options": [
+    "are",
+    "is",
+    "have"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 25,
+   "q": "🥚 This is ___ egg.",
+   "options": [
+    "the",
+    "a",
+    "an"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 26,
+   "q": "🐶 I ___ a dog.",
+   "options": [
+    "have",
+    "am",
+    "has"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 27,
+   "q": "👧🏊 She ___ swim.",
+   "options": [
+    "is",
+    "are",
+    "can"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 28,
+   "q": "🏠 They ___ at home.",
+   "options": [
+    "am",
+    "are",
+    "is"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 29,
+   "q": "👨‍🍳 He ___ a cook.",
+   "options": [
+    "is",
+    "are",
+    "am"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 30,
+   "q": "👧👦😢 They ___ sad.",
+   "options": [
+    "are",
+    "am",
+    "is"
+   ],
+   "correct": "A"
+  }
+ ],
+ "Elementary": [
+  {
+   "n": 1,
+   "q": "By the time we reached the stadium, the match ___ for twenty minutes.",
+   "options": [
+    "has been going on",
+    "was going on",
+    "had been going on",
+    "went on"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 2,
+   "q": "Not only ___ the exam, but she also received the highest score in the region.",
+   "options": [
+    "she passed",
+    "did she pass",
+    "had she been passed",
+    "she did pass"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "Had the driver checked the tyres, the breakdown ___ prevented.",
+   "options": [
+    "would be",
+    "could be",
+    "could have been",
+    "can have been"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 4,
+   "q": "The painting ___ by a famous artist more than three centuries ago.",
+   "options": [
+    "is thinking to create",
+    "thinks to have been created",
+    "is thought to have been created",
+    "is thought to create"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 5,
+   "q": "I would rather you ___ me the truth yesterday instead of hiding it.",
+   "options": [
+    "had told",
+    "told",
+    "tell",
+    "have told"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 6,
+   "q": "Hardly ___ the house when it started to pour with rain.",
+   "options": [
+    "had we left",
+    "we left",
+    "we had left",
+    "did we leave"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 7,
+   "q": "The village, the history of ___ goes back a thousand years, attracts many tourists.",
+   "options": [
+    "whose",
+    "which",
+    "that",
+    "whom"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "It is about time the council ___ the broken street lights.",
+   "options": [
+    "will repair",
+    "repairs",
+    "has repaired",
+    "repaired"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 9,
+   "q": "On no account ___ the laboratory equipment be used without supervision.",
+   "options": [
+    "will you",
+    "you will",
+    "you should",
+    "should"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 10,
+   "q": "The longer the negotiations continue, the more difficult an agreement ___.",
+   "options": [
+    "become",
+    "becomes",
+    "became",
+    "becoming"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 11,
+   "q": "The minister is reported ___ the country early this morning.",
+   "options": [
+    "to leave",
+    "to be leaving",
+    "leaving",
+    "to have left"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 12,
+   "q": "No sooner had the concert started ___ the power went off.",
+   "options": [
+    "then",
+    "that",
+    "than",
+    "when"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "Little ___ that his small mistake would cost the company so much money.",
+   "options": [
+    "had he been known",
+    "he knew",
+    "he did know",
+    "did he know"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ The passage primarily suggests that the book fair was",
+   "options": [
+    "a well-organised effort that achieved its charitable aim",
+    "only about selling new books",
+    "a failure because few people came",
+    "organised by the hospital staff"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 15,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ What can be inferred about Malika’s online course?",
+   "options": [
+    "Her parents did not like her meals",
+    "The course only taught baking",
+    "She stopped the course after a week",
+    "Regular practice with feedback improved her cooking"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 16,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ Javlon’s experience on the bus implies that",
+   "options": [
+    "an unexpected interesting event can change our plans",
+    "he was too tired to listen",
+    "he disliked the driver",
+    "the journey was very short"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 17,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ The shoemaker’s help most directly allowed Sardor to",
+   "options": [
+    "buy new boots",
+    "become a shoemaker",
+    "play the final in his favourite boots",
+    "miss the final"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ Which detail best supports the claim that the book fair was successful?",
+   "options": [
+    "It was held on Sunday",
+    "By the evening, almost every book had been sold",
+    "It took place in the school hall",
+    "Families gave old books"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ The phrase “telling the passengers about the old buildings” most nearly indicates that",
+   "options": [
+    "the driver shared knowledge about local history",
+    "the buildings were new",
+    "the driver was lost",
+    "the passengers were bored"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "📖 Matnni o‘qing:\n\nLast Sunday, pupils from School No. 12 organised a book fair in their school hall. They collected old books from their families, sold them at low prices, and gave all the money to a local children’s hospital. By the evening, almost every book had been sold.\n\nMalika joined an online cooking course because she wanted to cook for her family. Every week the course shows her three new recipes and asks her to upload a photo of the finished dish. After two months, her parents said her meals tasted much better than before.\n\nJavlon took a long bus ride to visit his grandparents in Samarkand. He had planned to sleep during the journey, but the driver started telling the passengers about the old buildings they were passing. Javlon listened carefully and stayed awake the whole way.\n\nThe day before the football final, Sardor found that one of his boots was badly torn. His neighbour, a shoemaker, stitched the boot that evening. Sardor was grateful because he could play in his favourite boots after all.\n\n❓ Overall, the passages illustrate",
+   "options": [
+    "the dangers of travelling",
+    "people solving problems and helping one another",
+    "the importance of money only",
+    "the failure of technology"
+   ],
+   "correct": "B"
+  }
+ ],
+ "Intermediate": [
+  {
+   "n": 1,
+   "q": "Only after the final report was published ___ how serious the problem had been.",
+   "options": [
+    "the public realised",
+    "the public had realised",
+    "did the public realise",
+    "had the public been realised"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 2,
+   "q": "Were the weather to improve tomorrow, the ceremony ___ outdoors as planned.",
+   "options": [
+    "takes place",
+    "will take place",
+    "had taken place",
+    "would take place"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 3,
+   "q": "Such ___ the demand for tickets that the website crashed within minutes.",
+   "options": [
+    "was",
+    "were",
+    "had",
+    "did"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "Had the engineers not detected the crack, the bridge ___ during the storm.",
+   "options": [
+    "might collapse",
+    "will have collapsed",
+    "might have collapsed",
+    "had collapsed"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 5,
+   "q": "The school insisted that every pupil ___ a uniform during the inspection.",
+   "options": [
+    "wear",
+    "is wearing",
+    "wore",
+    "wears"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 6,
+   "q": "I’d rather the meeting ___ postponed until everyone can attend.",
+   "options": [
+    "is",
+    "were",
+    "will be",
+    "had"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 7,
+   "q": "The ancient manuscript is believed ___ in a monastery in the twelfth century.",
+   "options": [
+    "copying",
+    "to be copying",
+    "to have been copied",
+    "to copy"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 8,
+   "q": "___ nothing more to discuss, the chairperson closed the meeting.",
+   "options": [
+    "It being",
+    "Being there",
+    "There was",
+    "There being"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 9,
+   "q": "The last candidate ___ was a recent graduate from Tashkent.",
+   "options": [
+    "to interview",
+    "interviewed being",
+    "interviewing",
+    "to be interviewed"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 10,
+   "q": "It was not so much the price ___ the poor service that made customers leave.",
+   "options": [
+    "but",
+    "that",
+    "as",
+    "than"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 11,
+   "q": "Barely ___ the stage when the audience began to applaud.",
+   "options": [
+    "did the singer step onto",
+    "had the singer stepped onto",
+    "the singer had stepped onto",
+    "the singer stepped onto"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "q": "At no time ___ the passwords be written down on paper.",
+   "options": [
+    "you should",
+    "should",
+    "you must",
+    "will you"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 13,
+   "q": "The higher the temperature rose, the faster the ice ___.",
+   "options": [
+    "melts",
+    "melting",
+    "has melted",
+    "melted"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ The director’s statement most strongly implies that",
+   "options": [
+    "longer opening hours can bring benefits without large extra costs",
+    "the children’s section should close",
+    "the library is losing money",
+    "students prefer to study at home"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 15,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ The discovery under the apple tree suggests that",
+   "options": [
+    "the family buried the tin themselves",
+    "the history centre already knew about the tin",
+    "the coins were fake",
+    "the garden had kept hidden historical objects for many years"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 16,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ The railway company’s provision of buses and text messages indicates",
+   "options": [
+    "that the train ran on time",
+    "an attempt to reduce passengers’ inconvenience",
+    "indifference to passengers",
+    "that the company caused the flood"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 17,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ Nilufar’s decision to repair the sewing machine implies",
+   "options": [
+    "that she wanted to sell it",
+    "that the machine could not be fixed",
+    "a preference for fixing things rather than replacing them",
+    "that repair cafés are compulsory"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ Which inference is best supported by the library paragraph?",
+   "options": [
+    "The trial produced enough evidence to keep the new hours",
+    "Costs increased dramatically",
+    "The library now closes at 6 p.m.",
+    "Children can stay until 10 p.m."
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 19,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ The history centre’s hope to find out who buried the tin underscores",
+   "options": [
+    "doubts that the coins are real",
+    "the historical interest of the objects",
+    "the family’s wish to sell the map",
+    "a lack of interest in the past"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 20,
+   "q": "📖 Matnni o‘qing:\n\nAfter a year-long trial, a city library decided to keep its late-opening hours. The library now stays open until 10 p.m. on weekdays, but the children’s section still closes at 6 p.m. The director says the change has attracted many more students without increasing costs significantly.\n\nWhile digging a new garden, a family discovered a small metal tin buried under an apple tree. It contained several coins from the 1920s and a handwritten map. The family has handed the tin to a regional history centre, which hopes to find out who buried it and why.\n\nPassengers on the 7:15 train were informed that the service would be cancelled because of flooding on the line. Although many of them were frustrated, the railway company arranged free buses and sent text messages with updates. Most passengers reached the city about ninety minutes late.\n\nNilufar’s sewing machine had not worked for years because its motor had broken. Instead of throwing it away, she took it to a repair café run by retired engineers. They fixed the motor and showed her how to clean and oil the machine herself.\n\n❓ Collectively, the passages highlight",
+   "options": [
+    "practical responses to problems and the value of preserving things",
+    "the inevitability of failure",
+    "the superiority of new technology",
+    "the inefficiency of public services"
+   ],
+   "correct": "A"
+  }
+ ],
+ "Advanced": [
+  {
+   "n": 1,
+   "q": "Seldom ___ such unanimous acclaim for a debut novel.",
+   "options": [
+    "critics expressed",
+    "did critics expressed",
+    "critics have expressed",
+    "have critics expressed"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 2,
+   "q": "Not only ___ the original hypothesis, but it also exposed flaws in the entire research design.",
+   "options": [
+    "has the experiment refute",
+    "did the experiment refute",
+    "the experiment refuted",
+    "the experiment had refuted"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "Were the funding to have been secured earlier, the excavation ___ before the floods.",
+   "options": [
+    "might be completed",
+    "may complete",
+    "would complete",
+    "might have been completed"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "So pervasive ___ the corruption that the entire administration had to be dismissed.",
+   "options": [
+    "were",
+    "was",
+    "did",
+    "it was"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "Had the committee consulted local residents, the proposal ___ far less opposition.",
+   "options": [
+    "would meet",
+    "would have met",
+    "had met",
+    "will have met"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "It is imperative that the findings ___ by an independent panel before publication.",
+   "options": [
+    "were verified",
+    "will be verified",
+    "be verified",
+    "are verified"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "The auditors recommended that the accounts ___ and that the results be made public.",
+   "options": [
+    "are re-examined",
+    "will be re-examined",
+    "were re-examined",
+    "be re-examined"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 8,
+   "q": "I would sooner the negotiations ___ in private than broadcast live.",
+   "options": [
+    "be conducted",
+    "would be conducted",
+    "are conducted",
+    "were conducted"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 9,
+   "q": "The final decision has been held ___ pending the outcome of the investigation.",
+   "options": [
+    "on abeyance",
+    "under abeyance",
+    "in abeyance",
+    "at abeyance"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 10,
+   "q": "___ the overwhelming evidence, the defendant continued to deny all charges.",
+   "options": [
+    "Notwithstanding",
+    "Despite of",
+    "Although",
+    "However"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 11,
+   "q": "The theory, the empirical basis of ___ has been widely questioned, is still taught in many universities.",
+   "options": [
+    "which",
+    "whom",
+    "that",
+    "whose"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 12,
+   "q": "What the region urgently needs ___ not more promises but concrete investment.",
+   "options": [
+    "were",
+    "are",
+    "is",
+    "have"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "Scarcely had the treaty been signed ___ hostilities broke out again.",
+   "options": [
+    "when",
+    "then",
+    "that",
+    "than"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 14,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The author’s central claim is that",
+   "options": [
+    "replications are unnecessary in education research",
+    "policymakers should ignore all research",
+    "the field accepted an appealing finding without sufficient scrutiny",
+    "the intervention clearly benefits all pupils"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 15,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The author’s attitude toward the original study is best characterised as",
+   "options": [
+    "sceptical in light of the reanalysis and failed replications",
+    "cautiously optimistic",
+    "enthusiastically supportive",
+    "entirely neutral"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 16,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The critics’ concession that a subgroup effect “cannot be ruled out entirely” functions primarily to",
+   "options": [
+    "praise the original researchers",
+    "withdraw their criticism",
+    "prove that the intervention works",
+    "acknowledge a remaining possibility while maintaining their overall position"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 17,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ Which statement would the author most likely endorse?",
+   "options": [
+    "Textbooks are always reliable",
+    "One study is enough to change national policy",
+    "Influential claims should be independently verified before being widely adopted",
+    "Excluding participants never affects results"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The reference to three replications “registered in advance” serves to",
+   "options": [
+    "suggest that policymakers were right",
+    "strengthen the evidence against the original effect",
+    "criticise the independent team",
+    "show that the effect is robust"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The strongest evidence that the original analysis was flawed is that",
+   "options": [
+    "restoring the excluded participants reduced the effect to almost zero",
+    "textbooks presented it as fact",
+    "it was used in hundreds of schools",
+    "the study was cited for two decades"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "📖 Matnni o‘qing:\n\nFor more than two decades, a celebrated longitudinal study was cited as proof that a brief classroom intervention could permanently raise pupils’ academic motivation. Policymakers adopted the programme in hundreds of schools, and textbooks presented its findings as settled fact.\n\nThe consensus began to unravel when an independent team obtained the original dataset and discovered that a substantial proportion of participants who had dropped out had simply been excluded from the analysis. Once these cases were restored, the reported effect shrank to a level indistinguishable from zero. Three large-scale replications, each registered in advance and conducted in different countries, subsequently found no lasting benefit whatsoever.\n\nDefenders of the original work argue that the intervention may still help particular subgroups, and the critics concede that this possibility cannot be ruled out entirely. Nevertheless, they insist that the burden of proof now lies with those who make such claims. What the episode reveals, they contend, is less the failure of a single study than the readiness of an entire field to accept attractive conclusions without demanding independent verification.\n\n❓ The overall tone of the passage is",
+   "options": [
+    "indifferent",
+    "critical and analytical",
+    "promotional",
+    "humorous"
+   ],
+   "correct": "B"
+  }
+ ]
+}

@@ -1,0 +1,2444 @@
+{
+ "1-sinf": [
+  {
+   "n": 1,
+   "q": "Stolda 18 ta, 15 ta va 21 ta nok. Hammasi nechta?",
+   "options": [
+    "50",
+    "54",
+    "64",
+    "44"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "Qutida 40 ta qalam bor edi. 13 tasi olindi. Nechta qoldi?",
+   "options": [
+    "23",
+    "33",
+    "25",
+    "27"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 3,
+   "q": "19 ta + 26 ta − 9 ta = ?",
+   "options": [
+    "36",
+    "38",
+    "34",
+    "26"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "Bir javonda 27 ta, ikkinchisida 18 ta daftar. Jami nechta?",
+   "options": [
+    "55",
+    "35",
+    "45",
+    "43"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 5,
+   "q": "33 ta konfet bor edi. 15 tasi yeyildi. Nechta qoldi?",
+   "options": [
+    "22",
+    "28",
+    "16",
+    "18"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "14 ta, 13 ta va 17 ta shar. Hammasi nechta?",
+   "options": [
+    "34",
+    "54",
+    "42",
+    "44"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 7,
+   "q": "Bir uyda 26 ta, ikkinchisida 24 ta eshik. Birinchidan 9 tasi bo‘yaldi. Bo‘yalmagan eshiklar jami?",
+   "options": [
+    "43",
+    "50",
+    "41",
+    "39"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 8,
+   "q": "Uch savatda 23, 16 va 15 ta olma. Har biridan 4 tadan olindi. Qolgani?",
+   "options": [
+    "38",
+    "46",
+    "42",
+    "50"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "42 ta gul bor edi. 17 tasi sovg‘a qilindi, keyin 8 ta keltirildi. Endi nechta?",
+   "options": [
+    "33",
+    "25",
+    "31",
+    "35"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 10,
+   "q": "15 ta + 25 ta − 12 ta = ?",
+   "options": [
+    "28",
+    "38",
+    "30",
+    "26"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 11,
+   "q": "Sariq avtobusda 22 bola, oq avtobusda 14, qizilda 16. Hammasi nechta?",
+   "options": [
+    "62",
+    "52",
+    "42",
+    "48"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "q": "34 ta qog‘oz bor edi. 16 tasi ishlatildi. Nechta qoldi?",
+   "options": [
+    "18",
+    "20",
+    "22",
+    "16"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "q": "24 ta, 17 ta va 13 ta yong‘oq. Jami nechta?",
+   "options": [
+    "64",
+    "54",
+    "44",
+    "52"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 14,
+   "q": "27 ta qush daraxtda edi. 8 tasi uchib ketdi. Nechta qoldi?",
+   "options": [
+    "17",
+    "19",
+    "21",
+    "35"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 15,
+   "q": "Bir sinfda 25 ta, ikkinchisida 19 ta, uchinchisida 13 ta stul. Hammasi nechta?",
+   "options": [
+    "67",
+    "55",
+    "47",
+    "57"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 16,
+   "q": "50 ta tuxum bor edi. 14 tasi ishlatildi. Nechta qoldi?",
+   "options": [
+    "34",
+    "26",
+    "36",
+    "46"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "17 ta + 28 ta − 14 ta = ?",
+   "options": [
+    "31",
+    "33",
+    "29",
+    "41"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "Qutilarda 38 ta, 25 ta va 13 ta. Eng katta qutidan eng kichigini ayiring.",
+   "options": [
+    "23",
+    "35",
+    "25",
+    "12"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "Avtobusda 32 kishi bor edi. 12 tasi tushdi, 6 tasi chiqdi. Endi nechta?",
+   "options": [
+    "20",
+    "24",
+    "28",
+    "26"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 20,
+   "q": "23 ta kitob + 17 ta kitob − 9 ta kitob = ?",
+   "options": [
+    "49",
+    "31",
+    "29",
+    "33"
+   ],
+   "correct": "B"
+  }
+ ],
+ "2-sinf": [
+  {
+   "n": 1,
+   "q": "46 + 38 + 27 + 17 - 32 = ?",
+   "options": [
+    "92",
+    "86",
+    "106",
+    "96"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 2,
+   "q": "74 - 19 + 33 - 26 + 18 = ?",
+   "options": [
+    "80",
+    "70",
+    "60",
+    "90"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 3,
+   "q": "2·(3·(14+9)-4·(11-6))+18 = ?",
+   "options": [
+    "82",
+    "108",
+    "132",
+    "116"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "4·((17+7)-2·(8-3))+5·(19-8) = ?",
+   "options": [
+    "101",
+    "111",
+    "90",
+    "121"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "(47+35)-(26+18)+3·(15-7) = ?",
+   "options": [
+    "38",
+    "52",
+    "62",
+    "72"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 6,
+   "q": "Uch xona: 16 m × 7 m, 14 m × 9 m va 11 m × 8 m. Yuzlari yig‘indisi?",
+   "options": [
+    "336",
+    "326",
+    "316",
+    "306"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 7,
+   "q": "Uch quti: 46, 38 va 26 ta nok. Har biridan 11 tadan olindi. Qolgan noklar jami?",
+   "options": [
+    "99",
+    "77",
+    "66",
+    "88"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "Uch bog‘: 15 m × 10 m, 13 m × 9 m va 12 m × 8 m. Uchala panjara uzunligi yig‘indisi?",
+   "options": [
+    "124 m",
+    "144 m",
+    "134",
+    "117 m"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "2 soat 45 daqiqa + 1 soat 35 daqiqa + 40 daqiqa. Jami?",
+   "options": [
+    "4 soat 60 daqiqa",
+    "4 soat 120 daqiqa",
+    "5 soat 20 daqiqa",
+    "5 soat"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 10,
+   "q": "4 ta daftar 15 so‘mdan, 3 ta qalam 12 so‘mdan, 2 ta chizg‘ich 9 so‘mdan. Jami narxdan 20 so‘m chegirma. To‘lov?",
+   "options": [
+    "94",
+    "84",
+    "104",
+    "114"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 11,
+   "q": "3·(2·(15+9)-(17-5))+4·8 = ?",
+   "options": [
+    "108",
+    "152",
+    "140",
+    "126"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "90 - 4·(14-6)+2·(12+8)-17 = ?",
+   "options": [
+    "81",
+    "65",
+    "97",
+    "71"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "q": "Uch sinf: 27, 33 va 29 o‘quvchi. Jami o‘quvchidan 16 tasi yo‘q edi. Nechta o‘quvchi darsda?",
+   "options": [
+    "89",
+    "63",
+    "83",
+    "73"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "38 + 26 + 19 + 14 - 13 - 15 = ?",
+   "options": [
+    "59",
+    "69",
+    "97",
+    "79"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 15,
+   "q": "4·((13+7)-4)-2·(15-8)+12 = ?",
+   "options": [
+    "50",
+    "86",
+    "62",
+    "74"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 16,
+   "q": "Uch bog‘ yuzi: 13 m × 8 m, 15 m × 6 m va 11 m × 9 m. Jami yuzadan 45 m² gulzor kesildi. Qolgan yuza?",
+   "options": [
+    "258",
+    "293",
+    "238",
+    "248"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 17,
+   "q": "To‘rt bola 18, 25, 14 va 21 ta konfet oldi. Eng ko‘p olgandan tashqari uchtasining yig‘indisi?",
+   "options": [
+    "78",
+    "53",
+    "60",
+    "39"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 18,
+   "q": "3 soat 35 daqiqa + 2 soat 45 daqiqa − 1 soat 50 daqiqa. Natija?",
+   "options": [
+    "3 soat 90 daqiqa",
+    "4 soat 40 daqiqa",
+    "4 soat 30 daqiqa",
+    "5 soat 10 daqiqa"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "2·(6·7 + 3·5)-4·(8+4) = ?",
+   "options": [
+    "66",
+    "82",
+    "74",
+    "114"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "Uch do‘kon 43, 36 va 29 ta kitob sotdi. Keyin har biriga yana 15 tadan qo‘shildi. Jami kitob?",
+   "options": [
+    "153",
+    "168",
+    "108",
+    "123"
+   ],
+   "correct": "A"
+  }
+ ],
+ "3-sinf": [
+  {
+   "n": 1,
+   "q": "465 + 318 + 176 - 209 = ?",
+   "options": [
+    "740",
+    "650",
+    "750",
+    "850"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 2,
+   "q": "860 - 273 + 184 - 121 = ?",
+   "options": [
+    "650",
+    "670",
+    "550",
+    "750"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 3,
+   "q": "4·(127+73)-2·(160-55)+44 = ?",
+   "options": [
+    "644",
+    "634",
+    "734",
+    "534"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 4,
+   "q": "5·136 + 3·128 - 4·117 = ?",
+   "options": [
+    "586",
+    "596",
+    "496",
+    "696"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "1/2·440 + 1/3·390 + 1/4·320 = ?",
+   "options": [
+    "400",
+    "460",
+    "410",
+    "430"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "Uch xona: 26 m × 15 m, 24 m × 17 m va 28 m × 13 m. Yuzlari yig‘indisi?",
+   "options": [
+    "1062",
+    "1262",
+    "1162",
+    "1152"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "Uch savat: 360, 240 va 200 ta olxo‘ri. Har birining 1/4 qismi olindi. Olinganlar jami?",
+   "options": [
+    "800",
+    "200",
+    "160",
+    "240"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "Uch to‘siq: 44 m × 16 m, 38 m × 22 m va 32 m × 18 m. Uchala panjara yig‘indisi?",
+   "options": [
+    "360 m",
+    "340",
+    "300 m",
+    "320 m"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 9,
+   "q": "2 soat 45 daqiqa + 3 soat 35 daqiqa + 1 soat 55 daqiqa. Jami?",
+   "options": [
+    "8 soat 15 daqiqa",
+    "8 soat 35 daqiqa",
+    "6 soat 135 daqiqa",
+    "7 soat 75 daqiqa"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 10,
+   "q": "4 tadan 145 so‘m, 5 tadan 118 so‘m, 6 tadan 52 so‘m. Jami + 136 so‘m yetkazib berish. To‘lov?",
+   "options": [
+    "1782",
+    "1572",
+    "1618",
+    "1482"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 11,
+   "q": "800 - 3·(156-76)+4·85 = ?",
+   "options": [
+    "840",
+    "1000",
+    "900",
+    "800"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "1/2·640 + 1/4·360 - 1/2·140 = ?",
+   "options": [
+    "300",
+    "380",
+    "340",
+    "360"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "Uch guruh: 190, 250 va 280 bola. Jami bolalarning 1/4 qismi medal oldi. Nechta medal?",
+   "options": [
+    "200",
+    "720",
+    "160",
+    "180"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "553 + 228 + 174 - 156 - 139 = ?",
+   "options": [
+    "640",
+    "760",
+    "560",
+    "660"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "6·114 - 4·98 + 2·137 = ?",
+   "options": [
+    "576",
+    "466",
+    "666",
+    "566"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 16,
+   "q": "Uch xona yuzi: 24 m × 15 m, 22 m × 16 m va 18 m × 14 m. Jami yuzaning yarmi?",
+   "options": [
+    "964",
+    "482",
+    "432",
+    "522"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 17,
+   "q": "To‘rt quti 160, 240, 200 va 120 ta. Eng kichigidan tashqari uchtasining yig‘indisining 1/4 qismi?",
+   "options": [
+    "150",
+    "120",
+    "180",
+    "600"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "6 soat 10 daqiqa + 2 soat 35 daqiqa − 3 soat 25 daqiqa. Natija?",
+   "options": [
+    "5 soat 20 daqiqa",
+    "4 soat 80 daqiqa",
+    "6 soat 20 daqiqa",
+    "5 soat 40 daqiqa"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 19,
+   "q": "8·112 + 6·85 - 5·96 = ?",
+   "options": [
+    "926",
+    "726",
+    "1126",
+    "846"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "Uch ferma 340, 460 va 320 ta tuxum. Jami tuxumning 1/4 qismi?",
+   "options": [
+    "1120",
+    "380",
+    "250",
+    "280"
+   ],
+   "correct": "D"
+  }
+ ],
+ "4-sinf": [
+  {
+   "n": 1,
+   "q": "Bir son 7 ta minglik, 5 ta o‘nlik va 2 ta birlikdan tashkil topgan. Bu qanday son?",
+   "options": [
+    "7 520",
+    "7 052",
+    "7 502",
+    "70 502"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "Quyidagi sonlardan qaysi biri 6 ga bo‘linganda 4 qoldiq beradi?",
+   "options": [
+    "51",
+    "48",
+    "46",
+    "44"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 3,
+   "q": "8888 + 888 + 88 + 8 = ?",
+   "options": [
+    "9 862",
+    "9 872",
+    "9 772",
+    "9 882"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 4,
+   "q": "□ : 8 = 7 (qoldiq △) tenglamasida △ ning eng katta qiymati nechaga teng?",
+   "options": [
+    "9",
+    "6",
+    "8",
+    "7"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 5,
+   "q": "1 + 2 + 3 + 4 + … + 18 = ?",
+   "options": [
+    "153",
+    "171",
+    "161",
+    "180"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "Bir bochka 15 l suv, bir stakan esa 250 ml suv sig‘diradi. Bochkaning sig‘imi stakanikidan necha marta katta?",
+   "options": [
+    "600",
+    "40",
+    "60",
+    "6"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "Kvadratning perimetri 44 sm. Uning tomoni uzunligi qancha?",
+   "options": [
+    "11 sm",
+    "22 sm",
+    "12 sm",
+    "4 sm"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 8,
+   "q": "To‘g‘ri to‘rtburchak shaklidagi yerning uzunligi 27 m, eni 14 m. Yuzini hisoblang.",
+   "options": [
+    "368 m²",
+    "388 m²",
+    "378 m²",
+    "82 m²"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "3/8 ni o‘nli kasrga aylantiring.",
+   "options": [
+    "0,375",
+    "0,3",
+    "0,38",
+    "0,625"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 10,
+   "q": "Kubning nechta qirrasi bor?",
+   "options": [
+    "10",
+    "8",
+    "6",
+    "12"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "Nodira opa har kuni 135 ta somsa sotadi. 2 hafta davomida nechta somsa sotadi?",
+   "options": [
+    "1 950",
+    "945",
+    "1 890",
+    "1 880"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "6 ta sonning o‘rtacha qiymati 15 ga teng. Bitta son olib tashlangach, qolgan 5 ta sonning o‘rtacha qiymati 13 ga teng bo‘ldi. Olib tashlangan son nechaga teng?",
+   "options": [
+    "25",
+    "15",
+    "20",
+    "13"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "q": "To‘g‘ri to‘rtburchakning eni 8 sm, uzunligi enidan uch baravar katta. Yuzini hisoblang.",
+   "options": [
+    "96 sm²",
+    "192 sm²",
+    "184 sm²",
+    "64 sm²"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 14,
+   "q": "Hozir soat 14:35. Soat 18:05 gacha qancha vaqt bor?",
+   "options": [
+    "4 soat 30 daqiqa",
+    "3 soat 40 daqiqa",
+    "3 soat 20 daqiqa",
+    "3 soat 30 daqiqa"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "Quyidagi o‘nli kasrlardan qaysi biri eng kichik?",
+   "options": [
+    "0,009",
+    "9,0",
+    "0,9",
+    "0,09"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 16,
+   "q": "Dadam 4 kg kartoshka va 3 kg piyozni jami 27 ming so‘mga sotib oldi. 1 kg kartoshka 3 ming so‘m bo‘lsa, 1 kg piyoz necha so‘m?",
+   "options": [
+    "6 ming so‘m",
+    "4 ming so‘m",
+    "3 ming so‘m",
+    "5 ming so‘m"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 17,
+   "q": "Shanba kuni muzeyga kelganlar (🙂 = 40 kishi):\nKattalar: 🙂🙂🙂🙂🙂🙂\nKeksalar: 🙂🙂\nBolalar: keksalardan 🙂🙂🙂 ta ko‘p\nMuzeyga jami necha kishi kelgan?",
+   "options": [
+    "440",
+    "480",
+    "560",
+    "520"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 18,
+   "q": "Azizning 60 ta markasi bor. U Bekzodga 9 ta marka bergach, ikkalasida markalar soni teng bo‘ldi. Bekzodda dastlab nechta marka bo‘lgan?",
+   "options": [
+    "33",
+    "45",
+    "42",
+    "51"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "Idishda 6,4 l sharbat bor. Uning 3/8 qismi ichildi. Idishda qolgan sharbat hajmini ml da hisoblang.",
+   "options": [
+    "4 000",
+    "40",
+    "2 400",
+    "400"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "Shakl 10 ta bir xil to‘g‘ri to‘rtburchakdan iborat (⬛ — bo‘yalgan):\n⬛⬜⬛⬜⬛\n⬜⬛⬜⬜⬜\nBo‘yalmagan qism butun shaklning necha foizini tashkil qiladi?",
+   "options": [
+    "70%",
+    "60%",
+    "50%",
+    "40%"
+   ],
+   "correct": "B"
+  }
+ ],
+ "5-sinf": [
+  {
+   "n": 1,
+   "q": "((7/8-1/4)·2/3):(1/3+1/6) = ?",
+   "options": [
+    "4/5",
+    "5/6",
+    "5/8",
+    "5/12"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "4¹⁄₃-1³⁄₄+2⁵⁄₁₂ = ?",
+   "options": [
+    "17/4",
+    "5",
+    "9/2",
+    "13/3"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "3/4·(1¹⁄₃+2/3)-5/6 = ?",
+   "options": [
+    "2/3",
+    "1",
+    "1/2",
+    "5/6"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "2¹⁄₄·1¹⁄₃:3/5 = ?",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "9/5"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 5,
+   "q": "1-(1/3·(3/4-1/4))+1/6 = ?",
+   "options": [
+    "1",
+    "2/3",
+    "7/6",
+    "5/6"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 6,
+   "q": "5,4 : 1,8 · 0,5 + 1,5 = ?",
+   "options": [
+    "3,5",
+    "3",
+    "1,5",
+    "2,5"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 7,
+   "q": "180 ning 2/3 qismining 3/4 qismidan 45 ning 1/5 qismini ayiring.",
+   "options": [
+    "99",
+    "90",
+    "81",
+    "72"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 8,
+   "q": "Avval sonning 1/3 qismi, keyin qolganining 1/4 qismi olindi, 36 qoldi. Asl sonning 3/4 qismi?",
+   "options": [
+    "48",
+    "54",
+    "72",
+    "27"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 9,
+   "q": "300 dan 1/5 qismi ayirildi, yangi songa uning 1/4 qismi qo‘shildi. Natijaning 2/5 qismi?",
+   "options": [
+    "150",
+    "96",
+    "240",
+    "120"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 10,
+   "q": "500 so‘m +20%, keyin −25%, so‘ng yarmi. Yakuniy qiymat?",
+   "options": [
+    "200",
+    "250",
+    "300",
+    "225"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "24 soni qaysi sonning 3/5 qismining 2/5 qismi?",
+   "options": [
+    "100",
+    "80",
+    "60",
+    "150"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 12,
+   "q": "280 ta daftar 2:3:4:5 nisbatda. Eng katta qismning 3/5 qismi?",
+   "options": [
+    "100",
+    "48",
+    "80",
+    "60"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 13,
+   "q": "3:8 = x:40 dagi x ga 5 qo‘shib, 2/5 qismini oling.",
+   "options": [
+    "10",
+    "20",
+    "8",
+    "6"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 14,
+   "q": "Xona 15 m × 12 m, ichidan 5 m × 4 m kesildi. Qolgan yuz 2 m × 2 m plitka. Nechta plitka?",
+   "options": [
+    "45",
+    "35",
+    "80",
+    "40"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "Uchburchak asosi 16 sm, balandligi 12 sm. Shu yuza, yangi asos 24 sm. Yangi balandlikka 2 sm qo‘shing.",
+   "options": [
+    "14 sm",
+    "8 sm",
+    "10 sm",
+    "12 sm"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 16,
+   "q": "Kvadrat yuzi 144 sm². Perimetridan bitta tomonni ayiring.",
+   "options": [
+    "48",
+    "24",
+    "36",
+    "12"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "20×15 to‘g‘ri to‘rtburchakdan 5×4 va 6×3 kesildi. Qolgan yuza?",
+   "options": [
+    "262",
+    "280",
+    "238",
+    "282"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "Quti 10 sm × 6 sm × 5 sm, ichidan 5 sm × 3 sm × 2 sm. Qolgan hajm?",
+   "options": [
+    "30",
+    "250",
+    "300",
+    "270"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 19,
+   "q": "40 daqiqa 45 km/soat, keyin 1 soat 30 daqiqa 50 km/soat. Jami masofa?",
+   "options": [
+    "105 km",
+    "120 km",
+    "100 km",
+    "95 km"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "120 km: avval 1 soat 15 daqiqa 48 km/soat, qolgani 40 km/soat. Qolgan qismga vaqt?",
+   "options": [
+    "2 soat",
+    "1 soat 30 daqiqa",
+    "1 soat",
+    "1 soat 15 daqiqa"
+   ],
+   "correct": "B"
+  }
+ ],
+ "6-sinf": [
+  {
+   "n": 1,
+   "q": "(5/6-1/4)·(3/7+1/14) = ?",
+   "options": [
+    "1/2",
+    "7/24",
+    "7/12",
+    "7/48"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "3¹⁄₄-1⁵⁄₆+1/3 = ?",
+   "options": [
+    "7/4",
+    "5/3",
+    "19/12",
+    "3/2"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 3,
+   "q": "(4/7:8/21)-3/4 = ?",
+   "options": [
+    "3/2",
+    "1/2",
+    "1",
+    "3/4"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "120 ning 2/3 qismining 3/5 qismidan 90 ning 1/6 qismini ayiring.",
+   "options": [
+    "33",
+    "48",
+    "15",
+    "38"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "(3/4+1/8):(5/16) = ?",
+   "options": [
+    "2",
+    "35/128",
+    "5/2",
+    "14/5"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "1³⁄₅·2¹⁄₂:5/6 = ?",
+   "options": [
+    "6",
+    "5",
+    "24/5",
+    "10/3"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "1-(2/3·(1/4+1/2)) = ?",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "1/3"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "7,2 : 0,9 · 1,5 - 4,5 = ?",
+   "options": [
+    "7,5",
+    "8",
+    "6,5",
+    "12"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 9,
+   "q": "Son 20% oshib 180 bo‘ldi. Asl sonning 2/5 qismi?",
+   "options": [
+    "50",
+    "60",
+    "150",
+    "72"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 10,
+   "q": "800 so‘mlik tovar 15% arzonlashdi, keyin yangi narx 10% qimmatlashdi. Yakuniy narx?",
+   "options": [
+    "760",
+    "748",
+    "680",
+    "800"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 11,
+   "q": "Ikki marta 20% chegirmadan keyin narx 480 so‘m. Eski narx?",
+   "options": [
+    "720",
+    "672",
+    "750",
+    "800"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "63 soni 252 ning necha foizi?",
+   "options": [
+    "20%",
+    "40%",
+    "25%",
+    "30%"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "72 soni qaysi sonning 45 foizi?",
+   "options": [
+    "117",
+    "180",
+    "144",
+    "160"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "150 ta qalam 4:5:6 nisbatda. Eng katta qismning 2/3 qismi?",
+   "options": [
+    "60",
+    "50",
+    "36",
+    "40"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "5:8 = x:48 dagi x dan 6 ni ayiring.",
+   "options": [
+    "24",
+    "30",
+    "36",
+    "18"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 16,
+   "q": "Nisbat 4:7:9, jami 160. Eng kichik qism?",
+   "options": [
+    "40",
+    "32",
+    "56",
+    "72"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 17,
+   "q": "To‘g‘ri to‘rtburchak perimetri 64 sm, bir tomoni 18 sm. Yuzi?",
+   "options": [
+    "256 sm²",
+    "224 sm²",
+    "252 sm²",
+    "288 sm²"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "Uchburchak yuzi 48 sm², asosi 8 sm. Balandlik 3 sm oshirilsa, yangi yuza?",
+   "options": [
+    "56 sm²",
+    "51 sm²",
+    "60 sm²",
+    "72 sm²"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "Kvadrat yuzi 169 sm². Perimetridan tomonini ayiring.",
+   "options": [
+    "39",
+    "13",
+    "52",
+    "26"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "L-shakl: 18×12 dan 6×5 kesib olingan. Qolgan yuza?",
+   "options": [
+    "30",
+    "196",
+    "216",
+    "186"
+   ],
+   "correct": "D"
+  }
+ ],
+ "7-sinf": [
+  {
+   "n": 1,
+   "q": "x/3-(x-2)/4=2 tenglamaning ildizi?",
+   "options": [
+    "18",
+    "12",
+    "6",
+    "24"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 2,
+   "q": "5/6:10/9·4/3 = ?",
+   "options": [
+    "9/16",
+    "1",
+    "5/8",
+    "3/2"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "(1-1/4):(2/3+1/6) = ?",
+   "options": [
+    "5/8",
+    "3/4",
+    "9/10",
+    "10/9"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 4,
+   "q": "3(x+4)-2(2x-1)=9 ildizi?",
+   "options": [
+    "5",
+    "7",
+    "−5",
+    "3"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "500 so‘mlik tovar 20% qimmatlashdi, so‘ng 20% arzonlashdi. Yakuniy narx?",
+   "options": [
+    "520",
+    "500",
+    "480",
+    "400"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 6,
+   "q": "150 ta daftar 2:3:5 nisbatda. O‘rta guruhning 2/3 qismi?",
+   "options": [
+    "30",
+    "20",
+    "50",
+    "45"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 7,
+   "q": "3:7 = 12:x bo‘lsa, x nechaga teng?",
+   "options": [
+    "21",
+    "36",
+    "84",
+    "28"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 8,
+   "q": "To‘g‘ri to‘rtburchak perimetri 60 sm, bir tomoni 12 sm. Yuzi?",
+   "options": [
+    "216 sm²",
+    "240 sm²",
+    "144 sm²",
+    "180 sm²"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 9,
+   "q": "Parallelogramm asosi 18 sm, balandligi 6 sm. Shu yuza, asos 12 sm bo‘lsa, yangi balandlik?",
+   "options": [
+    "4 sm",
+    "8 sm",
+    "12 sm",
+    "9 sm"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 10,
+   "q": "Kvadrat yuzi 169 sm². Perimetri va tomoni yig‘indisi?",
+   "options": [
+    "65",
+    "52",
+    "78",
+    "182"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 11,
+   "q": "Teng yonli uchburchakning uchidagi burchagi 40°. Asosidagi burchagi nechaga teng?",
+   "options": [
+    "40°",
+    "70°",
+    "140°",
+    "50°"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "q": "Uchburchakning ikki burchagi 48° va 67°. Uchinchi burchagi nechaga teng?",
+   "options": [
+    "55°",
+    "65°",
+    "75°",
+    "115°"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 13,
+   "q": "6, 10, 10, 14, 20 sonlarining medianasi va o‘rta arifmetigi yig‘indisi?",
+   "options": [
+    "24",
+    "22",
+    "20",
+    "26"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 14,
+   "q": "2 soat 45 daqiqada 198 km. Tezlik?",
+   "options": [
+    "80 km/soat",
+    "75 km/soat",
+    "66 km/soat",
+    "72 km/soat"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "162 ning 4/9 qismining 3/8 qismi?",
+   "options": [
+    "72",
+    "36",
+    "27",
+    "24"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 16,
+   "q": "Narx 25% tushib 270 so‘m bo‘ldi. Eski narx?",
+   "options": [
+    "350",
+    "345",
+    "360",
+    "337,5"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "Aylana radiusi 8 sm. Yuzi uzunligidan necha π ga katta?",
+   "options": [
+    "16π",
+    "64π",
+    "48π",
+    "32π"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "5x+7=2x+22 ildizini 3x-4 ga qo‘ying.",
+   "options": [
+    "8",
+    "11",
+    "5",
+    "15"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "2¹⁄₃-1³⁄₄+5/12 = ?",
+   "options": [
+    "7/12",
+    "5/6",
+    "13/12",
+    "1"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 20,
+   "q": "63 soni qaysi sonning 35 foizi?",
+   "options": [
+    "220,5",
+    "160",
+    "200",
+    "180"
+   ],
+   "correct": "D"
+  }
+ ],
+ "8-sinf": [
+  {
+   "n": 1,
+   "q": "x²+6x-7=0 ildizlari yig‘indisi nechaga teng?",
+   "options": [
+    "7",
+    "6",
+    "−7",
+    "−6"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 2,
+   "q": "x²+6x-7=0 ildizlari ko‘paytmasi nechaga teng?",
+   "options": [
+    "7",
+    "−6",
+    "−7",
+    "6"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 3,
+   "q": "Katetlari 8 va 15. Gipotenuzasi nechaga teng?",
+   "options": [
+    "17",
+    "120",
+    "13",
+    "23"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "x²=144 bo‘lsa, x nechaga teng?",
+   "options": [
+    "±12",
+    "72",
+    "12",
+    "−12"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "y=x²-3x grafigi x o‘qini qaysi nuqtalarda kesadi?",
+   "options": [
+    "(0; 0) va (−3; 0)",
+    "(−3; 0)",
+    "(0; 3)",
+    "(0; 0) va (3; 0)"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "x²-10x+21=0 tenglamani yeching.",
+   "options": [
+    "x=4, x=6",
+    "x=−3, x=−7",
+    "x=3, x=7",
+    "x=1, x=21"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "x²+4x-12=0 diskriminanti nechaga teng?",
+   "options": [
+    "−32",
+    "64",
+    "8",
+    "40"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "To‘g‘ri to‘rtburchak diagonali 25, bir tomoni 15. Ikkinchi tomoni nechaga teng?",
+   "options": [
+    "40",
+    "30",
+    "20",
+    "10"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 9,
+   "q": "Kvadratning diagonallari qanday?",
+   "options": [
+    "Teng emas",
+    "Teng va perpendikulyar",
+    "Faqat teng",
+    "Parallel"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 10,
+   "q": "Romb diagonallari 18 va 10. Yuzi nechaga teng?",
+   "options": [
+    "45",
+    "28",
+    "180",
+    "90"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "x²-64=0 bo‘lsa, x nechaga teng?",
+   "options": [
+    "64",
+    "±32",
+    "±8",
+    "8"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "Markaziy burchak 110°. Shu yoyga tayanuvchi ichki chizilgan burchak nechaga teng?",
+   "options": [
+    "110°",
+    "55°",
+    "220°",
+    "70°"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 13,
+   "q": "Gipotenuza 26, bir katet 10. Ikkinchi katet nechaga teng?",
+   "options": [
+    "24",
+    "36",
+    "18",
+    "16"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 14,
+   "q": "x²-7x+10=0 ildizlari yig‘indisi va ko‘paytmasi:",
+   "options": [
+    "−7 va 10",
+    "7 va 10",
+    "−7 va −10",
+    "7 va −10"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 15,
+   "q": "Trapetsiya asoslari 9 va 15, balandligi 8. Yuzi nechaga teng?",
+   "options": [
+    "96",
+    "192",
+    "32",
+    "48"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 16,
+   "q": "y=2x² grafigi qaysi tomonga ochiladi?",
+   "options": [
+    "Chapga",
+    "O‘ngga",
+    "Pastga",
+    "Yuqoriga"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 17,
+   "q": "(x+5)²=0 tenglamaning ildizi nechaga teng?",
+   "options": [
+    "5",
+    "−5 (ikkilangan)",
+    "±5",
+    "0"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 18,
+   "q": "To‘g‘ri to‘rtburchak tomonlari 12 va 16. Diagonali nechaga teng?",
+   "options": [
+    "192",
+    "4",
+    "20",
+    "28"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 19,
+   "q": "Ikki son ko‘paytmasi 54, yig‘indisi 15. Kattasi nechaga teng?",
+   "options": [
+    "9",
+    "18",
+    "6",
+    "12"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 20,
+   "q": "Narvon 13 m, pastki uchi devordan 5 m. Qancha balandlikka yetadi?",
+   "options": [
+    "10 m",
+    "8 m",
+    "18 m",
+    "12 m"
+   ],
+   "correct": "D"
+  }
+ ],
+ "9-sinf": [
+  {
+   "n": 1,
+   "q": "Arifmetik progressiyada a₁₂=40, d=3. a₁ nechaga teng?",
+   "options": [
+    "37",
+    "10",
+    "4",
+    "7"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 2,
+   "q": "a₁=4, a₁₀=31 bo‘lgan arifmetik progressiyaning 10 hadi yig‘indisi nechaga teng?",
+   "options": [
+    "155",
+    "35",
+    "175",
+    "310"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 3,
+   "q": "Geometrik progressiyada a₄=54, q=3. a₁ nechaga teng?",
+   "options": [
+    "18",
+    "1",
+    "6",
+    "2"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "2x+y=11, x-y=1 sistemada x nechaga teng?",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "2cos 60° = ?",
+   "options": [
+    "2",
+    "1",
+    "√3",
+    "1/2"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 6,
+   "q": "sin²30° = ?",
+   "options": [
+    "1/4",
+    "1/2",
+    "3/4",
+    "√3/4"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 7,
+   "q": "y=-x²+6x funksiyaning uchi qaysi nuqtada?",
+   "options": [
+    "(3; 9)",
+    "(3; 0)",
+    "(−3; 9)",
+    "(6; 0)"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 8,
+   "q": "O‘xshashlik koeffitsienti 3. Yuzalari nisbati nechaga teng?",
+   "options": [
+    "9",
+    "6",
+    "27",
+    "3"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 9,
+   "q": "tan 60° = ?",
+   "options": [
+    "√3",
+    "1/√3",
+    "√3/2",
+    "1"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 10,
+   "q": "Zar tashlanganda juft son tushish ehtimoli nechaga teng?",
+   "options": [
+    "1/3",
+    "1/2",
+    "2/3",
+    "1/6"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 11,
+   "q": "x+3y=13 va y=3 bo‘lsa, x nechaga teng?",
+   "options": [
+    "22",
+    "4",
+    "10",
+    "−4"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "q": "Arifmetik progressiya: 5, 9, 13, … a₁₅ nechaga teng?",
+   "options": [
+    "61",
+    "65",
+    "60",
+    "57"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "q": "Geometrik progressiya: 3, 6, 12, … dastlabki 5 had yig‘indisi nechaga teng?",
+   "options": [
+    "96",
+    "48",
+    "45",
+    "93"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 14,
+   "q": "y=x²-4 grafigi x o‘qini qaysi nuqtalarda kesib o‘tadi?",
+   "options": [
+    "(4; 0)",
+    "(0; −4)",
+    "(2; 0) va (−2; 0)",
+    "(2; 0)"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 15,
+   "q": "Ikkita tanga tashlanganda ikkalasida ham gerb tushish ehtimoli nechaga teng?",
+   "options": [
+    "1/2",
+    "1/4",
+    "1/3",
+    "3/4"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 16,
+   "q": "To‘g‘ri burchakli uchburchakda qarshi katet 5, gipotenuza 13. Burchakning sinusi nechaga teng?",
+   "options": [
+    "13/5",
+    "5/12",
+    "5/13",
+    "12/13"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "x²-x-12=0 tenglamaning ildizlari qaysi?",
+   "options": [
+    "6 va −2",
+    "12 va −1",
+    "3 va −4",
+    "4 va −3"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 18,
+   "q": "Arifmetik progressiyaning n-hadi formulasi qaysi?",
+   "options": [
+    "a_n=a₁·n+d",
+    "a_n=a₁+nd²",
+    "a_n=a₁·dⁿ⁻¹",
+    "a_n=a₁+(n-1)d"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 19,
+   "q": "Ikki son yig‘indisi 26, ayirmasi 6. Kichigi nechaga teng?",
+   "options": [
+    "13",
+    "8",
+    "10",
+    "16"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 20,
+   "q": "Har hafta 5000 so‘mdan yig‘iladi, boshlang‘ich 0. 6 haftadan keyin jami necha so‘m bo‘ladi?",
+   "options": [
+    "11000",
+    "25000",
+    "30000",
+    "35000"
+   ],
+   "correct": "C"
+  }
+ ],
+ "10-sinf": [
+  {
+   "n": 1,
+   "q": "sin²75° + cos²75° = ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "1/2"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 2,
+   "q": "log₃ 81 = ?",
+   "options": [
+    "3",
+    "4",
+    "9",
+    "27"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 3,
+   "q": "2³ˣ=64 tenglamaning ildizi nechaga teng?",
+   "options": [
+    "4/3",
+    "6",
+    "3",
+    "2"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 4,
+   "q": "tan 45°+cos 60° = ?",
+   "options": [
+    "3/2",
+    "1/2",
+    "2",
+    "1"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 5,
+   "q": "log₁₀ 0,01 = ?",
+   "options": [
+    "−1",
+    "2",
+    "0,1",
+    "−2"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "a=(8; 6) vektorning uzunligi nechaga teng?",
+   "options": [
+    "7",
+    "48",
+    "10",
+    "14"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 7,
+   "q": "Kubning qirrasi 5 sm. Kubning to‘la sirti nechaga teng?",
+   "options": [
+    "100 sm²",
+    "150 sm²",
+    "25 sm²",
+    "125 sm²"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 8,
+   "q": "log₅ 125 = ?",
+   "options": [
+    "2",
+    "5",
+    "25",
+    "3"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 9,
+   "q": "(1/3)ˣ=27 tenglamaning ildizi nechaga teng?",
+   "options": [
+    "−3",
+    "3",
+    "−1/3",
+    "1/3"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 10,
+   "q": "cos²30° - sin²30° = ?",
+   "options": [
+    "0",
+    "√3/2",
+    "1",
+    "1/2"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "To‘g‘ri burchakli parallelepiped o‘lchamlari 4 sm, 6 sm va 7 sm. Hajmi nechaga teng?",
+   "options": [
+    "188 sm³",
+    "168 sm³",
+    "17 sm³",
+    "148 sm³"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 12,
+   "q": "a=(3; -4) va b=(-1; 6) vektorlar yig‘indisi qaysi?",
+   "options": [
+    "(2; 2)",
+    "(2; −10)",
+    "(4; −10)",
+    "(−3; −24)"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 13,
+   "q": "Muntazam piramidaning asosi kvadrat, tomoni 6 sm, balandligi 10 sm. Hajmi nechaga teng?",
+   "options": [
+    "200 sm³",
+    "60 sm³",
+    "120 sm³",
+    "360 sm³"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 14,
+   "q": "Silindr radiusi 3 sm, balandligi 5 sm. Hajmi nechaga teng?",
+   "options": [
+    "30π sm³",
+    "75π sm³",
+    "45π sm³",
+    "15π sm³"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 15,
+   "q": "Daraxtdan 20 m masofada turib, ko‘tarilish burchagi 45° o‘lchandi. Daraxtning balandligi nechaga teng?",
+   "options": [
+    "10 m",
+    "20√3 m",
+    "20 m",
+    "20√2 m"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 16,
+   "q": "Geometrik progressiyaning birinchi hadi 81, maxraji 1/3. 5-hadi nechaga teng?",
+   "options": [
+    "1/3",
+    "9",
+    "1",
+    "3"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "Arifmetik progressiya: 4, 7, 10, 13, 16, 19. Dastlabki 6 had yig‘indisi nechaga teng?",
+   "options": [
+    "69",
+    "72",
+    "63",
+    "57"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 18,
+   "q": "Radiusi 3 sm bo‘lgan sharning hajmi nechaga teng?",
+   "options": [
+    "27π sm³",
+    "36π sm³",
+    "108π sm³",
+    "12π sm³"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "36 varaqli kartadan tasodifiy 1 ta olinsa, qizil (yurak) mast olish ehtimoli nechaga teng?",
+   "options": [
+    "1/2",
+    "1/36",
+    "1/9",
+    "1/4"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 20,
+   "q": "Tomonlari 4 sm bo‘lgan teng tomonli uchburchakning yuzi nechaga teng?",
+   "options": [
+    "4√3 sm²",
+    "16 sm²",
+    "8√3 sm²",
+    "2√3 sm²"
+   ],
+   "correct": "A"
+  }
+ ],
+ "11-sinf": [
+  {
+   "n": 1,
+   "q": "Quyidagi limitning qiymati nechaga teng? lim_(x→∞) (5x²-3)/(2x²+x)",
+   "options": [
+    "5/2",
+    "∞",
+    "−3",
+    "0"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 2,
+   "q": "f(x)=(2x-1)⁴ bo‘lsa, f'(1) nechaga teng?",
+   "options": [
+    "4",
+    "16",
+    "8",
+    "1"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 3,
+   "q": "∫ 1/(1+x²) dx = ?",
+   "options": [
+    "arctg x+C",
+    "arcsin x+C",
+    "1/x+C",
+    "ln (1+x²)+C"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 4,
+   "q": "log₂ x+log₂ (x-2)=3 tenglamaning ildizi qaysi? x>2",
+   "options": [
+    "−2",
+    "4",
+    "2",
+    "8"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 5,
+   "q": "d/dx[ln x] hosilasi qaysi?",
+   "options": [
+    "x",
+    "ln x",
+    "eˣ",
+    "1/x"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 6,
+   "q": "C(10,3) kombinatsiya nechaga teng?",
+   "options": [
+    "120",
+    "13",
+    "720",
+    "30"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 7,
+   "q": "i²⁰²⁵ = ?",
+   "options": [
+    "1",
+    "−i",
+    "−1",
+    "i"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 8,
+   "q": "Cheksiz qator yig‘indisi nechaga teng? ∑(n=1..∞) (1/3)ⁿ",
+   "options": [
+    "1/2",
+    "1/3",
+    "3/2",
+    "1"
+   ],
+   "correct": "A"
+  },
+  {
+   "n": 9,
+   "q": "y=eˣ egri chizig‘iga x=0 nuqtada o‘tkazilgan urinma tenglamasi qaysi?",
+   "options": [
+    "y=-x+1",
+    "y=x+1",
+    "y=x",
+    "y=1"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 10,
+   "q": "Konusning radiusi 6, balandligi 5. Hajmi nechaga teng?",
+   "options": [
+    "180π",
+    "20π",
+    "30π",
+    "60π"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 11,
+   "q": "Uchta tanga tashlanganda kamida bitta gerb tushish ehtimoli nechaga teng?",
+   "options": [
+    "1/2",
+    "1/8",
+    "7/8",
+    "3/8"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 12,
+   "q": "∫[0; π] sin x dx = ?",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "−2"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 13,
+   "q": "f(x)=x³-3x funksiyaning kritik nuqtalari qaysi?",
+   "options": [
+    "x=0, x=±1",
+    "x=±1",
+    "x=±3",
+    "x=0"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 14,
+   "q": "sin 2x=1 tenglamaning [0; π] dagi yechimi qaysi?",
+   "options": [
+    "x=π/2",
+    "x=π/6",
+    "x=π/3",
+    "x=π/4"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 15,
+   "q": "4ˣ=8ˣ⁻¹ tenglamaning ildizi nechaga teng?",
+   "options": [
+    "3/2",
+    "1",
+    "2",
+    "3"
+   ],
+   "correct": "D"
+  },
+  {
+   "n": 16,
+   "q": "∫[0; 3] x² dx = ?",
+   "options": [
+    "27",
+    "3",
+    "9",
+    "6"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 17,
+   "q": "(2+i)(2-i) = ?",
+   "options": [
+    "3",
+    "4-2i",
+    "5",
+    "4-i"
+   ],
+   "correct": "C"
+  },
+  {
+   "n": 18,
+   "q": "A(2; 3) nuqtadan 3x+4y-3=0 chiziqgacha masofa nechaga teng?",
+   "options": [
+    "15",
+    "3",
+    "12/5",
+    "5"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 19,
+   "q": "P(x)=-x²+8x-7 foyda funksiyasining eng katta qiymati nechaga teng?",
+   "options": [
+    "16",
+    "9",
+    "7",
+    "4"
+   ],
+   "correct": "B"
+  },
+  {
+   "n": 20,
+   "q": "Sharning hajmi 288π. Uning to‘la sirt yuzi nechaga teng?",
+   "options": [
+    "144π",
+    "36π",
+    "72π",
+    "96π"
+   ],
+   "correct": "A"
+  }
+ ]
+}

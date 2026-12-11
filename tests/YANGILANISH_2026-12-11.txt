@@ -1,0 +1,11 @@
+2026-12-11: barcha savollar yangilandi (darajasi o'sha qoldirildi).
+- Matematika 1–11-sinf: har sinfda 20 ta yangi savol, mavzu va qiyinlik eskisidek, sonlari va matni boshqa. Javoblar kompyuterda hisoblab tekshirilgan.
+- Mental arifmetika: 120 ta yangi misol, eskisi kabi 7 ta 1 xonali son, faqat "oddiy" (formulasiz) qo'shish-ayirish, natija 1–9.
+- Ingliz tili: Starter 20, Beginner 30, Elementary/Intermediate/Advanced 20 tadan; o'sha grammatika mavzulari, yangi o'qish matnlari (Advanced matni endi grammatika javoblarini ochib bermaydi).
+- IT: Frontend (HTML, CSS) va Backend Python 20 tadan, o'sha oson darajada.
+To'g'ri javob harflari A/B/C/D bo'yicha teng taqsimlangan.
+Eski savollar: tests/arxiv/eski_2026-12-11/
+
+Mental arifmetika (2026-12-11, keyinroq): foydalanuvchi bergan "Новая папка (2).zip" dan har bir daraja uchun bitta fayl olindi, 11 ta daraja.
+Javoblar PDF'dagi javoblar kaliti bilan solishtirildi (3 xonali formulasizda kalit yo'q, yig'indi hisoblandi).
+Asl PDF'lar: tests/mental_asl/2026-12-11/. 4-kitob.docx, 5-kitob.docx va 152 sahifali kitob rasm ko'rinishida, ular qo'shilmadi.
