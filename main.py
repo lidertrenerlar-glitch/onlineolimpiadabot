@@ -18,12 +18,16 @@ ADMIN_LOGIN = os.getenv("ADMIN_LOGIN", "admin")
 ADMIN_PASSWORD = os.getenv("ADMIN_PASSWORD", "").strip()
 DATABASE_URL = os.getenv("DATABASE_URL", "").strip()
 TZ_NAME = os.getenv("TIMEZONE", "Asia/Tashkent")
+# Majburiy obuna: bot shu kanalga ADMIN qilib qo‘yilishi kerak (a’zolikni tekshirish uchun). Bo‘sh qoldirilsa, tekshiruv o‘chadi.
+CHANNEL = os.getenv("CHANNEL_USERNAME", "@lideruzonlaynolimpiada").strip()
+CHANNEL_URL = os.getenv("CHANNEL_URL", "https://t.me/lideruzonlaynolimpiada").strip()
+INSTAGRAM_URL = os.getenv("INSTAGRAM_URL", "https://www.instagram.com/lider_trenerlar").strip()
 try:
     TZ = ZoneInfo(TZ_NAME)
 except Exception:
     TZ = timezone(timedelta(hours=5))
 
-VERSION = "2026-12-11d (bir telefondan bir nechta o‘quvchi; viloyat/tuman; vaqt xabarlari; tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
+VERSION = "2026-12-12 (majburiy obuna; bir telefondan bir nechta o‘quvchi; viloyat/tuman; vaqt xabarlari; tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
 SUBJECTS = ["Ingliz tili", "Matematika", "Mental arifmetika", "IT"]
 # Ingliz tili darajalari (tests/questions.json dagi bo‘limlar)
 ENGLISH_LEVELS = {"Starter": "Starter", "Beginner": "Beginner", "Elementary": "Elementary", "Intermediate": "Intermediate", "Advanced": "Advanced"}
@@ -371,8 +375,53 @@ def students_text(chat):
     us = students_of(chat)
     return "👥 Shu telefondan ro‘yxatdan o‘tgan o‘quvchilar:\n" + "\n".join(f"{i}. {student_short(u)}" for i, u in enumerate(us, 1))
 
+# ───────────────────────── Majburiy obuna ─────────────────────────
+async def is_subscribed(bot, uid):
+    if not CHANNEL:
+        return True
+    try:
+        m = await bot.get_chat_member(CHANNEL, uid)
+    except Exception as e:
+        # bot kanalga admin qilinmagan bo‘lsa tekshirib bo‘lmaydi: o‘quvchilar to‘xtab qolmasligi uchun o‘tkazib yuboriladi
+        print("Obunani tekshirib bo‘lmadi (bot kanalga admin qilinganmi?):", repr(e))
+        return True
+    status = str(getattr(m, "status", ""))
+    return status in ("member", "administrator", "creator", "owner") or (status == "restricted" and getattr(m, "is_member", False))
+
+def sub_markup():
+    return InlineKeyboardMarkup([
+        [InlineKeyboardButton("📢 Telegram kanalga obuna bo‘lish", url=CHANNEL_URL)],
+        [InlineKeyboardButton("📷 Instagramga obuna bo‘lish", url=INSTAGRAM_URL)],
+        [InlineKeyboardButton("✅ Tekshirish", callback_data="sub:check")],
+    ])
+
+SUB_TEXT = ("📢 Botdan foydalanish uchun avval quyidagi sahifalarimizga obuna bo‘ling:\n\n"
+            "1️⃣ Telegram kanal\n2️⃣ Instagram sahifa\n\nObuna bo‘lgach, “✅ Tekshirish” tugmasini bosing.")
+
+async def require_sub(uid, context):
+    """Obuna bo‘lmagan bo‘lsa, obuna tugmalarini yuboradi va False qaytaradi."""
+    if is_admin(uid) or await is_subscribed(context.bot, uid):
+        return True
+    await context.bot.send_message(uid, SUB_TEXT, reply_markup=sub_markup())
+    return False
+
+async def sub_callback(update, context):
+    query = update.callback_query
+    uid = query.from_user.id
+    if not await is_subscribed(context.bot, uid):
+        await query.answer("❌ Siz hali Telegram kanalga obuna bo‘lmadingiz. Avval obuna bo‘ling, keyin “Tekshirish” ni bosing.", show_alert=True)
+        return
+    await query.answer("✅ Rahmat!")
+    await query.edit_message_text("✅ Obuna tasdiqlandi. Rahmat!")
+    if students_of(uid):
+        await context.bot.send_message(uid, f"{students_text(uid)}\n\nTestni ishlash uchun “🧪 Testni boshlash” ni bosing.", reply_markup=home_keyboard(uid))
+    else:
+        await context.bot.send_message(uid, "Olimpiada botiga xush kelibsiz! Ro‘yxatdan o‘tish uchun “📝 Ro‘yxatdan o‘tish” ni bosing.", reply_markup=main_keyboard())
+
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat = update.effective_user.id
+    if not await require_sub(chat, context):
+        return ConversationHandler.END
     if students_of(chat):
         await update.message.reply_text(f"Assalomu alaykum!\n\n{students_text(chat)}\n\n"
                                         f"Testni ishlash uchun “🧪 Testni boshlash” ni bosing. Yana o‘quvchi qo‘shish uchun “{ADD_STUDENT}” ni bosing.",
@@ -383,6 +432,8 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
 async def registration_start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     chat = update.effective_user.id
+    if not await require_sub(chat, context):
+        return ConversationHandler.END
     have = students_of(chat)
     back = home_keyboard(chat) if have else main_keyboard()
     if get_setting("registration_enabled", "1") != "1":
@@ -524,6 +575,8 @@ async def choose_student(chat, context):
     if not us:
         await bot.send_message(chat, "Avval ro‘yxatdan o‘ting.", reply_markup=main_keyboard()); return
     ex = chat_exam(chat)
+    if not ex and not await require_sub(chat, context):
+        return
     if ex:
         await start_exam(ex["telegram_id"], context); return
     if len(us) == 1:
@@ -1305,6 +1358,7 @@ def main():
     app.add_handler(CallbackQueryHandler(answer_question, pattern=r"^answer:"))
     app.add_handler(CallbackQueryHandler(begin_callback, pattern=r"^begin:"))
     app.add_handler(CallbackQueryHandler(pick_callback, pattern=r"^pick:"))
+    app.add_handler(CallbackQueryHandler(sub_callback, pattern=r"^sub:"))
     app.add_handler(CallbackQueryHandler(delete_callback, pattern=r"^del(all)?:"))
     app.add_handler(CallbackQueryHandler(tests_callback, pattern=r"^qv:"))
     app.add_handler(MessageHandler(filters.Regex(r"^/del_m?\d+"), delete_command))
