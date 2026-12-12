@@ -27,7 +27,7 @@ try:
 except Exception:
     TZ = timezone(timedelta(hours=5))
 
-VERSION = "2026-12-12 (majburiy obuna; bir telefondan bir nechta o‘quvchi; viloyat/tuman; vaqt xabarlari; tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
+VERSION = "2026-12-12b (majburiy obuna; bir telefondan bir nechta o‘quvchi; viloyat/tuman; vaqt xabarlari; tugash vaqti; Mental arifmetika: 11 daraja; Ingliz tili, Matematika, IT yangilangan)"
 SUBJECTS = ["Ingliz tili", "Matematika", "Mental arifmetika", "IT"]
 # Ingliz tili darajalari (tests/questions.json dagi bo‘limlar)
 ENGLISH_LEVELS = {"Starter": "Starter", "Beginner": "Beginner", "Elementary": "Elementary", "Intermediate": "Intermediate", "Advanced": "Advanced"}
@@ -156,6 +156,8 @@ SCHEMA = [
         started_at TEXT, finished_at TEXT, duration_sec INTEGER, reason TEXT)""",
     """CREATE TABLE IF NOT EXISTS settings(key TEXT PRIMARY KEY, value TEXT)""",
     """CREATE TABLE IF NOT EXISTS admins(telegram_id BIGINT PRIMARY KEY)""",
+    # “✅ Tekshirish” bosib o‘tganlar (bot kanalni tekshira olmagan holatlar uchun)
+    """CREATE TABLE IF NOT EXISTS sub_ok(chat_id BIGINT PRIMARY KEY)""",
 ]
 
 def init_db():
@@ -376,15 +378,19 @@ def students_text(chat):
     return "👥 Shu telefondan ro‘yxatdan o‘tgan o‘quvchilar:\n" + "\n".join(f"{i}. {student_short(u)}" for i, u in enumerate(us, 1))
 
 # ───────────────────────── Majburiy obuna ─────────────────────────
-async def is_subscribed(bot, uid):
+async def is_subscribed(bot, uid, pressed=False):
     if not CHANNEL:
         return True
     try:
         m = await bot.get_chat_member(CHANNEL, uid)
     except Exception as e:
-        # bot kanalga admin qilinmagan bo‘lsa tekshirib bo‘lmaydi: o‘quvchilar to‘xtab qolmasligi uchun o‘tkazib yuboriladi
+        # bot kanalga admin qilinmagan bo‘lsa a’zolikni tekshirib bo‘lmaydi:
+        # tugmalar baribir ko‘rsatiladi, “Tekshirish” bosilgach o‘tkaziladi
         print("Obunani tekshirib bo‘lmadi (bot kanalga admin qilinganmi?):", repr(e))
-        return True
+        if pressed:
+            q_exec("INSERT INTO sub_ok(chat_id) VALUES(%s) ON CONFLICT DO NOTHING", (uid,))
+            return True
+        return q_one("SELECT 1 AS x FROM sub_ok WHERE chat_id=%s", (uid,)) is not None
     status = str(getattr(m, "status", ""))
     return status in ("member", "administrator", "creator", "owner") or (status == "restricted" and getattr(m, "is_member", False))
 
@@ -400,7 +406,7 @@ SUB_TEXT = ("📢 Botdan foydalanish uchun avval quyidagi sahifalarimizga obuna 
 
 async def require_sub(uid, context):
     """Obuna bo‘lmagan bo‘lsa, obuna tugmalarini yuboradi va False qaytaradi."""
-    if is_admin(uid) or await is_subscribed(context.bot, uid):
+    if await is_subscribed(context.bot, uid):
         return True
     await context.bot.send_message(uid, SUB_TEXT, reply_markup=sub_markup())
     return False
@@ -408,7 +414,7 @@ async def require_sub(uid, context):
 async def sub_callback(update, context):
     query = update.callback_query
     uid = query.from_user.id
-    if not await is_subscribed(context.bot, uid):
+    if not await is_subscribed(context.bot, uid, pressed=True):
         await query.answer("❌ Siz hali Telegram kanalga obuna bo‘lmadingiz. Avval obuna bo‘ling, keyin “Tekshirish” ni bosing.", show_alert=True)
         return
     await query.answer("✅ Rahmat!")
